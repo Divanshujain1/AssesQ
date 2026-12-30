@@ -1,0 +1,1 @@
+"""Owner: P1 (merge owner) - Thin FastAPI app assembler. Only mounts module routers."""

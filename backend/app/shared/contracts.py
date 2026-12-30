@@ -1,0 +1,1 @@
+"""Owner: Shared (P1 approves) - Enums and Pydantic schemas from docs/CONTRACTS.md."""

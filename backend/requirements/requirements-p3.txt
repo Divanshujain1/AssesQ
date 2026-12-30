@@ -1,0 +1,2 @@
+# Owner: P3 (Docling, OCR, Qdrant, BGE-small, BM25, FlashRank)
+

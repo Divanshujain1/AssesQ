@@ -1,0 +1,6 @@
+# Owner: P1 (aggregator only - add packages in your own requirements-pX.txt)
+-r requirements/requirements-p1.txt
+-r requirements/requirements-p2.txt
+-r requirements/requirements-p3.txt
+-r requirements/requirements-p4.txt
+

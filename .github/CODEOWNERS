@@ -1,0 +1,53 @@
+# Replace @p1-handle ... @p5-handle with real GitHub usernames before enabling branch protection.
+
+# Global / contracts (P1 approves)
+/backend/app/main.py                    @p1-handle
+/backend/app/shared/                    @p1-handle
+/backend/requirements.txt               @p1-handle
+/backend/pyproject.toml                 @p1-handle
+/backend/tests/conftest.py              @p1-handle
+/docs/CONTRACTS.md                      @p1-handle
+/docs/FOLDER_OWNERSHIP.md               @p1-handle
+/.github/                               @p1-handle
+
+# P1: Platform & Backend Lead
+/backend/app/core/                      @p1-handle
+/backend/app/auth/                      @p1-handle
+/backend/app/db/                        @p1-handle
+/backend/app/workflow/                  @p1-handle
+/backend/app/export/                    @p1-handle
+/backend/requirements/requirements-p1.txt @p1-handle
+/backend/tests/p1/                      @p1-handle
+/infra/                                 @p1-handle
+/docs/team/P1.md                        @p1-handle
+
+# P2: Assessment AI (Solvers & Marking)
+/backend/app/llm/                       @p2-handle
+/backend/app/solver/                    @p2-handle
+/backend/app/marking/                   @p2-handle
+/backend/requirements/requirements-p2.txt @p2-handle
+/backend/tests/p2/                      @p2-handle
+/eval/                                  @p2-handle
+/docs/EVALUATION.md                     @p2-handle
+/docs/team/P2.md                        @p2-handle
+
+# P3: Documents, RAG & Rewrite
+/backend/app/ingest/                    @p3-handle
+/backend/app/rag/                       @p3-handle
+/backend/app/rewrite/                   @p3-handle
+/backend/requirements/requirements-p3.txt @p3-handle
+/backend/tests/p3/                      @p3-handle
+/docs/team/P3.md                        @p3-handle
+
+# P4: Student Verification (Viva & Code)
+/backend/app/analysis/                  @p4-handle
+/backend/app/viva/                      @p4-handle
+/backend/app/sandbox/                   @p4-handle
+/backend/requirements/requirements-p4.txt @p4-handle
+/backend/tests/p4/                      @p4-handle
+/docs/team/P4.md                        @p4-handle
+
+# P5: Frontend, QA & Demo
+/frontend/                              @p5-handle
+/tests/e2e/                             @p5-handle
+/docs/team/P5.md                        @p5-handle

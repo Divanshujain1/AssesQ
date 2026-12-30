@@ -1,0 +1,1 @@
+"""Shared contracts and interfaces. Changes require PR + P1 approval."""

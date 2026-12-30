@@ -1,0 +1,1 @@
+"""Owner: Shared (P1 approves) - Protocol definitions: llm.complete, rag.retrieve, sandbox.run."""
