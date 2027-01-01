@@ -64,12 +64,35 @@ def normalize_line(line: str) -> str:
     return text
 
 
+_NUMERIC_MARKER = re.compile(r"\d{1,2}\s*[\.\)]\s+\S")
+_OPERATOR_BOUNDARY = set("+-*/=<>")
+
+
+def _numeric_split_allowed(text: str, start: int) -> bool:
+    index = start - 1
+    while index >= 0 and text[index].isspace():
+        index -= 1
+    if index < 0:
+        return True
+    return text[index] not in _OPERATOR_BOUNDARY
+
+
 def split_embedded_markers(text: str) -> list[str]:
     cleaned = normalize_line(text)
     if not cleaned:
         return []
-    parts = [part.strip() for part in INLINE_SPLIT.split(cleaned) if part and part.strip()]
-    return parts or [cleaned]
+    cuts = [0]
+    for match in INLINE_SPLIT.finditer(cleaned):
+        start = match.start()
+        if start <= 0:
+            continue
+        marker = cleaned[start:]
+        if _NUMERIC_MARKER.match(marker) and not _numeric_split_allowed(cleaned, start):
+            continue
+        cuts.append(start)
+    cuts.append(len(cleaned))
+    parts = [cleaned[cuts[i] : cuts[i + 1]].strip() for i in range(len(cuts) - 1)]
+    return [part for part in parts if part] or [cleaned]
 
 
 def match_question_start(line: str) -> dict[str, str] | None:

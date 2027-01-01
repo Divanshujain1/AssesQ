@@ -2,7 +2,7 @@
 
 P3 owns PDF/DOCX/OCR parsing, question records, hybrid retrieval, rewriting, equivalent variants, and indicative CO–PO–PSO class-gap analytics.
 
-This handover describes the local P3 implementation after Phase 7 remediation on 1 January 2027. It does not claim multi-team integration.
+This handover describes the local P3 implementation after D9 semantic retrieval investigation and remediation on 1 January 2027. Multi-team integration remains outstanding.
 
 ## Architecture and module locations
 
@@ -86,6 +86,8 @@ retrieve(course_id: str, query: str, *, institution_id: str | None = None, top_k
 
 Two-argument calls remain valid when every indexed chunk for the course belongs to one institution. If two campuses share the same `course_id`, retrieve fails closed with `ValueError` unless `institution_id` is supplied.
 
+Retrieve keeps the public chunk contract. Hits with content-token overlap are kept. Catalogue and identifier probes still need that overlap. On the BGE path, a zero-overlap natural-language query may keep hits when returned cosine meets the experimental relevance threshold 0.561. Callers must treat an empty list as insufficient evidence. Evidence sufficiency remains unverified: independent holdout showed that this experimental threshold is not a reliable sufficiency test.
+
 Production callers should pass `institution_id` or use:
 
 ```python
@@ -111,9 +113,11 @@ Academic notes/syllabus/textbook can be indexed after faculty-confirmed classifi
 ```python
 QuestionService.extract_from_parsed(...)
 QuestionService.patch_question(assignment_id, question_id, patch, actor_id=...)
-QuestionService.approve_questions(assignment_id, actor_id=...)
+QuestionService.approve_questions(assignment_id, actor_id=..., acknowledge_total_mismatch=False)
 QuestionService.records_for_solver(assignment_id)  # blocked until approved
 ```
+
+If extraction records `total_marks_mismatch`, approval raises `marks_review_required` until faculty passes `acknowledge_total_mismatch=true`. Acknowledgement records the review. Extracted item marks stay unchanged. PATCH `/assignments/{id}/questions` with `approve=true` forwards `acknowledge_total_mismatch`.
 
 ### Rewrite / variants / gaps
 
@@ -251,6 +255,33 @@ Phase 7 local verification on 1 January 2027:
 - Hash/memory P3-only E2E: completed
 - BGE + Qdrant + BM25 + RRF + FlashRank P3-only E2E: completed
 
+Phase 8B local verification on 1 January 2027:
+
+- `tests/p3`: **117 passed**
+- Standalone acceptance rerun: ingest 15/15, original 50-query retrieval, 12-query holdout, original papers plus expanded quizzes, 9/9 rewrite-to-variant citation continuity, analytics mismatches 0
+- Phase 8A measurements remain in `docs/p3_acceptance/phase8a/`
+- Rewrite still uses the labelled mock. Marker-based prompt-injection tests exercise deterministic gates only
+
+Final acceptance verification on 1 January 2027:
+
+- `tests/p3`: **119 passed**
+- DSA declared 40 / computed 48 produced `total_marks_mismatch`. Unacknowledged approval raised `marks_review_required`. Item marks stayed unchanged
+- Original 50-query metrics were preserved. Dense/hybrid/rerank Recall@5 remained **0.978**
+- Independent Riverton notes contain no `DSA_SEARCH_P1`, so `iso-inst-2` is an expected abstention. Corrected dense/hybrid/rerank Recall@5 is **1.000**
+- Separate 20-query paraphrase evaluation: supported Recall@5 **0.000**, false abstentions **20/20** in every mode. `MIN_OVERLAP` was not retuned
+- Phase 8B measurements remain in `docs/p3_acceptance/phase8b/`
+- Final verification measurements remain in `docs/p3_acceptance/final_verification/`
+- That verification left D9 open because paraphrase Recall@5 was 0.000. Archived details: `docs/p3_acceptance/final_verification/`
+
+D9 investigation and remediation on 1 January 2027:
+
+- `tests/p3`: **123 passed**
+- Unfiltered paraphrase rerank Recall@5 was **0.90**. The old overlap filter then produced Recall@5 **0.000**
+- After remediation, rerank paraphrase Recall@5 is **0.850** with **1** false abstention
+- Independent holdout rerank: supported Recall@5 **0.800**, unsupported detection **0.857**
+- BM25 query `index` now retrieves `dsa-searching.pdf`
+- Evidence sufficiency is not reliable. See `docs/P3_ACCEPTANCE_REPORT.md`
+
 ## Exact requirements from other owners
 
 ### P1
@@ -303,6 +334,8 @@ Phase 7 local verification on 1 January 2027:
 | Rewrite / mapping / written variants | Mock LLM |
 | Coding parameter generation | Deterministic local |
 | Expected-output verification | Mock pending; real path blocked |
+| Retrieval abstention | Lexical overlap, catalogue-probe overlap, and a development-calibrated BGE cosine floor. Empty list is a valid contract response. Independent holdout showed the cosine floor is not a reliable sufficiency test |
+| Marks mismatch review | Local gate; unresolved declared/computed disagreement blocks approval |
 | Class-gap analytics | Labelled synthetic evidence |
 | Partial PO/PSO coverage reporting | Local |
 | HTTP APIs, auth, durable DB | Blocked on P1 |
@@ -322,3 +355,5 @@ Phase 7 local verification on 1 January 2027:
 - [ ] P2/P4 finalized evidence replaces labelled fixtures
 - [ ] P5 consumes `GET /courses/{id}/gaps` and faculty review payloads, including stale and partial-coverage states
 - [ ] Staging run uses BGE + Qdrant + FlashRank, not hash embeddings
+- [ ] Faculty UI sends `acknowledge_total_mismatch` only after reviewing a declared/computed marks warning
+- [ ] Retrieval evaluation includes synonym-heavy supported queries and difficult unsupported queries. D9 remediating raised rerank paraphrase Recall@5 to 0.850, and independent holdout still showed unreliable evidence sufficiency

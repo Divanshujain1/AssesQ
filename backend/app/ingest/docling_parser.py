@@ -18,7 +18,7 @@ from app.ingest.schemas import ParsedBlock, ParsedDocument, ParsedPage
 _CONVERTERS: dict[bool, Any] = {}
 
 _HEADING_LABELS = {"title", "section_header", "heading"}
-_TABLE_LABELS = {"table"}
+_TABLE_LABELS = {"table", "document_index"}
 _LIST_LABELS = {"list_item", "list"}
 _SKIP_LABELS = {"picture", "page_header", "page_footer", "caption"}
 
@@ -72,7 +72,7 @@ def _item_pages(item: Any) -> list[int]:
 
 def _item_text(item: Any, document: Any) -> str:
     label = str(getattr(item, "label", "") or "").lower()
-    if label in _TABLE_LABELS and hasattr(item, "export_to_markdown"):
+    if (label in _TABLE_LABELS or type(item).__name__ in {"TableItem", "DocumentIndex"}) and hasattr(item, "export_to_markdown"):
         try:
             return str(item.export_to_markdown(document) or "").strip()
         except TypeError:
@@ -99,7 +99,7 @@ def _block_kind(item: Any) -> str:
     name = type(item).__name__
     if label in _HEADING_LABELS or name == "SectionHeaderItem":
         return "heading"
-    if label in _TABLE_LABELS or name == "TableItem":
+    if label in _TABLE_LABELS or name in {"TableItem", "DocumentIndex"}:
         return "table"
     if label in _LIST_LABELS:
         return "list_item"

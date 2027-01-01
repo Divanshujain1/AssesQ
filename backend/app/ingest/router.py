@@ -88,7 +88,11 @@ else:
         patch = {key: body[key] for key in ("text", "marks", "type", "outcomes", "time_minutes", "number") if key in body}
         try:
             if body.get("approve"):
-                return get_question_service().approve_questions(assignment_id, actor_id=actor_id)
+                return get_question_service().approve_questions(
+                    assignment_id,
+                    actor_id=actor_id,
+                    acknowledge_total_mismatch=bool(body.get("acknowledge_total_mismatch")),
+                )
             return get_question_service().patch_question(
                 assignment_id,
                 question_id,

@@ -2,6 +2,9 @@
 
 Audit date: 1 January 2027  
 Phase 7 remediation date: 1 January 2027  
+Phase 8B acceptance remediation date: 1 January 2027  
+Final acceptance verification date: 1 January 2027  
+D9 investigation and remediation date: 1 January 2027  
 Scope: P3-owned `backend/app/{ingest,rag,rewrite}` and `backend/tests/p3/`  
 Sources: `P3.md`, `docs/team/P3.md`, `MASTER_PLAN.md`, `docs/CONTRACTS.md`, `tldr_TechFiesta’27 EE-03.pdf`  
 Constraint: no new product features, no P1/P2/P4/P5 edits, no fabricated integration.
@@ -23,7 +26,7 @@ Classification key:
 | PDF/DOCX parsing | P3 Day 2, PPT parse/OCR | `VERIFIED_REAL` | Docling 2.159.2; ingest tests and both local E2E runs |
 | OCR for scans | P3 Day 2, Master Plan Should | `VERIFIED_REAL` | RapidOCR full-page path; scanned ingest/question tests |
 | Question records, marks, CO, rubric | P3 Day 3, CONTRACTS | `VERIFIED_LOCAL` | Deterministic splitter; 8 E2E records from the university paper |
-| Faculty correction and approval | P3 Day 3 | `VERIFIED_LOCAL` | PATCH service + `approve_questions`; solver payload after approval |
+| Faculty correction and approval | P3 Day 3 | `VERIFIED_LOCAL` | PATCH service + `approve_questions`; solver payload after approval. Declared/computed mismatch now requires `acknowledge_total_mismatch` |
 | Chunking with course metadata | P3 Day 4 | `VERIFIED_LOCAL` | Isolation tests keep `course_id`, `institution_id`, source, page |
 | BGE-small + BM25 into Qdrant | P3 Day 4, PPT | `VERIFIED_REAL` | Phase-1 tests and Phase 7 BGE/Qdrant E2E |
 | BM25 library `rank-bm25` | requirements-p3.txt | `VERIFIED_LOCAL` | Package is not installed; in-tree BM25 fallback is used |
@@ -46,7 +49,7 @@ Classification key:
 | Answer keys never indexed | P3 done-when | `VERIFIED_REAL` | Ingest, RAG, and both E2E key uploads |
 | Retrieval never returns another course | P3 done-when | `VERIFIED_LOCAL` | Isolation, phase-1, and BGE E2E tests |
 | P3 error envelope | CONTRACTS | `VERIFIED_LOCAL` | Error classes and routers emit `{"error":{"code","message"}}` |
-| Evaluation on rewrite/retrieval quality | P3 Day 9 | `INCOMPLETE` | Phase-1 retrieval metrics exist; 30–50 question rewrite study is not done |
+| Evaluation on rewrite/retrieval quality | P3 Day 9 | `INCOMPLETE` | Original, holdout, corrected, paraphrase, and independent-holdout retrieval metrics exist. Rerank paraphrase Recall@5 is 0.850. Independent holdout unsupported detection is 0.857. The 30–50 question rewrite study is not done |
 | Demo course ingest and format limits | P3 Day 10 | `INCOMPLETE` | Limits exist in ingest config; demo-course pack is not produced |
 | HTTP API mount and `/api/v1` | CONTRACTS, folder ownership | `BLOCKED_BY_DEPENDENCY` | FastAPI missing; `app.main` is a stub; routers resolve to `None` |
 
@@ -237,8 +240,55 @@ No P1/P2/P4 files were edited.
 - `rank-bm25` is listed but not installed; retrieval uses the local BM25 class.
 - Day 9 rewrite-quality study and Day 10 demo-course pack are unfinished.
 - Gap recommendations return top course hits; faculty must judge citation relevance.
-- Some extracted questions still have empty outcomes or null type, for example the BFS case-study item.
+- Some extracted questions still have empty outcomes or null type, for example parent headings such as `Answer the following`.
 - FastAPI is not installed, so live HTTP error bodies were not exercised.
+- Retrieval now treats lexical overlap as supporting evidence and uses an experimental BGE cosine threshold of 0.561 for zero-overlap natural-language queries. Evidence sufficiency remains unverified. Independent holdout showed that this experimental threshold is not a reliable sufficiency test.
+- `iso-inst-2` asks Riverton for `DSA_SEARCH_P1`. Independent Riverton notes omit that token, so empty retrieve is the expected abstention.
+- The preserved DSA acceptance paper declares 40 marks while the labelled item marks sum to 48. Approval now requires faculty acknowledgement of that warning.
+
+## 10. Phase 8B acceptance remediation
+
+Phase 8A standalone measurements are archived in `docs/p3_acceptance/phase8a/`. Phase 8B reran ingest, the original 50-query four-mode retrieval benchmark, question extraction, rewrite-to-variant generation, and class-gap analytics. Phase 8B details are archived in `docs/p3_acceptance/phase8b/P3_ACCEPTANCE_REPORT.md`.
+
+| Defect | Status | Evidence |
+|---|---|---|
+| Rewrite citations failed a new top-k check | Fixed | Approved citations are validated against the current institution-scoped index. 9/9 variant scenarios kept the rewrite citation IDs |
+| Debugging question split on `mid - 1.` | Fixed | Numeric markers after operators are not new questions. DSA F1 1.000 |
+| Unsupported queries returned same-course chunks | Fixed | Content-token abstention. Original unsupported set 5/5 empty. Holdout unsupported detection 1.000 |
+| Mock stripped injection markers and proposed | Fixed for marker cases | Direct and indirect probes raise `prompt_injection`. Real LLM resistance is untested |
+| DSA declared 40 vs computed 48 | Open | After the split fix the preserved paper marks still sum to 48 |
+
+Phase 8B local tests: `tests/p3` **117 passed**.
+
+## 11. Final acceptance verification
+
+Final verification reran ingest, the original 50-query four-mode retrieval benchmark, the 12-query holdout, question extraction, rewrite-to-variant generation, and class-gap analytics. It also added a marks-review gate, a separate corrected classification of `iso-inst-2`, and a 20-query paraphrase evaluation. Details remain in `docs/p3_acceptance/final_verification/`. Original 50-query labels and Phase 8B JSON remain unchanged.
+
+| Check | Status | Evidence |
+|---|---|---|
+| DSA declared 40 vs computed 48 warning | Verified | `total_marks_mismatch`: declared 40.0, computed 48.0 |
+| Extracted marks unchanged | Verified | DSA item marks identical before and after approval |
+| Unresolved mismatch cannot bypass review | Fixed | Unacknowledged `approve_questions` raises `marks_review_required` |
+| `iso-inst-2` classification | Reclassified separately | Riverton notes omit `DSA_SEARCH_P1`. Expected abstention. Original labels preserved |
+| Original 50-query metrics | Preserved | Dense/hybrid/rerank Recall@5 0.978 |
+| Corrected retrieval metrics | Recalculated | Dense/hybrid/rerank Recall@5 1.000. BM25 0.977 because `dsa-x1` still misses |
+| Paraphrase overlap evaluation | Open defect | 20/20 supported paraphrases abstained in every mode. Threshold not retuned |
+| Regression suite | Passed | `tests/p3` **119 passed** |
+
+## 12. D9 semantic retrieval investigation and remediation
+
+Investigation disabled the overlap filter and ranked the 20 synonym-heavy queries. Unfiltered rerank Recall@5 was 0.90. The old overlap filter then dropped Recall@5 to 0.000, so the failure originated in the final relevance filter. Precision@K for K=1 through 6 matched the labelling ceiling. Development queries calibrated a cosine floor of 0.561. BM25 now maps `indexes` to `index`.
+
+| Check | Status | Evidence |
+|---|---|---|
+| Failure stage | Identified | Unfiltered paraphrase retrieval found most labelled passages |
+| Cosine / FlashRank calibration | Measured | Development separated natural-language classes; FlashRank and margins overlapped |
+| Paraphrase evaluation | Partial | Rerank Recall@5 0.850, false abstentions 1 |
+| Independent holdout | Limitation | Supported Recall@5 0.800, unsupported detection 0.857 |
+| BM25 `index`/`indexes` | Fixed | BM25 returned `dsa-searching.pdf` for query `index` |
+| Regression suite | Passed | `tests/p3` **123 passed** |
+
+P3 is not ready to freeze. Independent holdout showed that evidence sufficiency remains unreliable, and the external P1/P2/P4 blockers remain.
 
 ## 9. Outstanding integration tasks
 

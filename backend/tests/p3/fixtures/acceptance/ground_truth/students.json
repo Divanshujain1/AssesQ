@@ -1,0 +1,242 @@
+[
+  {
+    "student_id": "s01",
+    "display_name": "Synthetic Student 01",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s02",
+    "display_name": "Synthetic Student 02",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s03",
+    "display_name": "Synthetic Student 03",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s04",
+    "display_name": "Synthetic Student 04",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s05",
+    "display_name": "Synthetic Student 05",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s06",
+    "display_name": "Synthetic Student 06",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s07",
+    "display_name": "Synthetic Student 07",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s08",
+    "display_name": "Synthetic Student 08",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s09",
+    "display_name": "Synthetic Student 09",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s10",
+    "display_name": "Synthetic Student 10",
+    "band": "strong",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s11",
+    "display_name": "Synthetic Student 11",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s12",
+    "display_name": "Synthetic Student 12",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s13",
+    "display_name": "Synthetic Student 13",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s14",
+    "display_name": "Synthetic Student 14",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s15",
+    "display_name": "Synthetic Student 15",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s16",
+    "display_name": "Synthetic Student 16",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s17",
+    "display_name": "Synthetic Student 17",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s18",
+    "display_name": "Synthetic Student 18",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s19",
+    "display_name": "Synthetic Student 19",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s20",
+    "display_name": "Synthetic Student 20",
+    "band": "mixed",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s21",
+    "display_name": "Synthetic Student 21",
+    "band": "weak",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s22",
+    "display_name": "Synthetic Student 22",
+    "band": "weak",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s23",
+    "display_name": "Synthetic Student 23",
+    "band": "weak",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s24",
+    "display_name": "Synthetic Student 24",
+    "band": "weak",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s25",
+    "display_name": "Synthetic Student 25",
+    "band": "weak",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s26",
+    "display_name": "Synthetic Student 26",
+    "band": "missing",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s27",
+    "display_name": "Synthetic Student 27",
+    "band": "missing",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s28",
+    "display_name": "Synthetic Student 28",
+    "band": "missing",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s29",
+    "display_name": "Synthetic Student 29",
+    "band": "missing",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  },
+  {
+    "student_id": "s30",
+    "display_name": "Synthetic Student 30",
+    "band": "missing",
+    "institution_id": "northbridge",
+    "course_id": "dsa-101",
+    "labelled_synthetic": true
+  }
+]

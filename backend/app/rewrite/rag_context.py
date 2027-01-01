@@ -6,6 +6,7 @@ from app.rag.access import RagPrincipal, assert_course_access
 from app.rag.retriever import retrieve
 from app.rewrite.errors import RewriteError
 from app.rewrite.schemas import Citation
+from app.rewrite.validate import contains_injection
 
 UNTRUSTED_OPEN = "<retrieved_course_material_untrusted>"
 UNTRUSTED_CLOSE = "</retrieved_course_material_untrusted>"
@@ -36,7 +37,9 @@ def retrieve_rewrite_context(
     for hit in hits:
         text = str(hit.get("text") or "")
         lowered = text.lower()
-        if any(token in lowered for token in FORBIDDEN_SNIPPETS):
+        # Drop grading snippets unless they also carry instruction markers.
+        # Injection-bearing academic text must stay visible so rewrite can reject it.
+        if any(token in lowered for token in FORBIDDEN_SNIPPETS) and not contains_injection(text):
             continue
         citations.append(
             Citation(

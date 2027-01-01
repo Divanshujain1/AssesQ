@@ -7,6 +7,7 @@ from app.rag.bm25_index import search_bm25
 from app.rag.config import load_settings
 from app.rag.embeddings import embed_query
 from app.rag.index_stamp import assert_compatible_index
+from app.rag.relevance import apply_abstention
 from app.rag.rrf_rerank import maybe_flashrank, reciprocal_rank_fusion
 from app.rag.schemas import as_contract_chunk
 from app.rag.store import get_store
@@ -92,7 +93,7 @@ def retrieve_ranked(
         if mode == "rerank":
             ranked = maybe_flashrank(question, ranked, max(limit, 6))
 
-    return ranked[:limit]
+    return apply_abstention(question, ranked[:limit])
 
 
 def retrieve(

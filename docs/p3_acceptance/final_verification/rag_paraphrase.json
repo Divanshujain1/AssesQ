@@ -1,0 +1,671 @@
+{
+  "query_count": 20,
+  "purpose": "Measure whether token-overlap abstention rejects semantically relevant paraphrases.",
+  "threshold_retuned": false,
+  "modes": {
+    "dense": {
+      "supported_recall_at_k": 0.0,
+      "false_abstentions": 20,
+      "rows": [
+        {
+          "id": "p-dsa-1",
+          "query": "How can a hunt through ranked values stay accurate after dropping a leftover portion?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-2",
+          "query": "Which container reconnects successor connectors so items run backward?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-3",
+          "query": "Where do colliding items go in a mapped repository that appends extras after a clash?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-4",
+          "query": "Why does a split-and-combine ranking method retain equal items in their prior sequence?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-5",
+          "query": "How does a layered walk reach nearby vertices before farther ones?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-6",
+          "query": "When can a yes-or-no property locate the earliest unsuccessful attempt?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-7",
+          "query": "Which placement method is cheap if values are already almost ranked?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-1",
+          "query": "How is a dependent object identified together with the parent it relies upon?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-2",
+          "query": "Which clause retains only summarised collections that satisfy a condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-3",
+          "query": "When must each determining field be able to pinpoint a row uniquely?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-4",
+          "query": "How can simultaneous updates be checked for a cycle of waiting workers?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-5",
+          "query": "Which lookup route does the optimiser favour for a highly pinpoint exact condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-6",
+          "query": "How does splitting stored facts render them recoverable afterwards?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-1",
+          "query": "What kernel record lets the supervisor pause a program and later continue it?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-2",
+          "query": "How is idle delay related to completion duration and processor use?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-3",
+          "query": "Which primitive can make a worker pause when a shared tally falls too far?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-4",
+          "query": "How does a cautious allocator keep grants from entering an unsafe situation?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-5",
+          "query": "Which policy throws out the slot that has sat idle for the greatest duration?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-6",
+          "query": "What happens to saved machine workspace when the processor moves from one program to a different program?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-7",
+          "query": "How do vacant and occupied tallies coordinate a maker with a taker?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        }
+      ]
+    },
+    "bm25": {
+      "supported_recall_at_k": 0.0,
+      "false_abstentions": 20,
+      "rows": [
+        {
+          "id": "p-dsa-1",
+          "query": "How can a hunt through ranked values stay accurate after dropping a leftover portion?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-2",
+          "query": "Which container reconnects successor connectors so items run backward?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-3",
+          "query": "Where do colliding items go in a mapped repository that appends extras after a clash?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-4",
+          "query": "Why does a split-and-combine ranking method retain equal items in their prior sequence?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-5",
+          "query": "How does a layered walk reach nearby vertices before farther ones?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-6",
+          "query": "When can a yes-or-no property locate the earliest unsuccessful attempt?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-7",
+          "query": "Which placement method is cheap if values are already almost ranked?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-1",
+          "query": "How is a dependent object identified together with the parent it relies upon?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-2",
+          "query": "Which clause retains only summarised collections that satisfy a condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-3",
+          "query": "When must each determining field be able to pinpoint a row uniquely?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-4",
+          "query": "How can simultaneous updates be checked for a cycle of waiting workers?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-5",
+          "query": "Which lookup route does the optimiser favour for a highly pinpoint exact condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-6",
+          "query": "How does splitting stored facts render them recoverable afterwards?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-1",
+          "query": "What kernel record lets the supervisor pause a program and later continue it?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-2",
+          "query": "How is idle delay related to completion duration and processor use?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-3",
+          "query": "Which primitive can make a worker pause when a shared tally falls too far?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-4",
+          "query": "How does a cautious allocator keep grants from entering an unsafe situation?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-5",
+          "query": "Which policy throws out the slot that has sat idle for the greatest duration?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-6",
+          "query": "What happens to saved machine workspace when the processor moves from one program to a different program?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-7",
+          "query": "How do vacant and occupied tallies coordinate a maker with a taker?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        }
+      ]
+    },
+    "hybrid": {
+      "supported_recall_at_k": 0.0,
+      "false_abstentions": 20,
+      "rows": [
+        {
+          "id": "p-dsa-1",
+          "query": "How can a hunt through ranked values stay accurate after dropping a leftover portion?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-2",
+          "query": "Which container reconnects successor connectors so items run backward?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-3",
+          "query": "Where do colliding items go in a mapped repository that appends extras after a clash?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-4",
+          "query": "Why does a split-and-combine ranking method retain equal items in their prior sequence?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-5",
+          "query": "How does a layered walk reach nearby vertices before farther ones?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-6",
+          "query": "When can a yes-or-no property locate the earliest unsuccessful attempt?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-7",
+          "query": "Which placement method is cheap if values are already almost ranked?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-1",
+          "query": "How is a dependent object identified together with the parent it relies upon?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-2",
+          "query": "Which clause retains only summarised collections that satisfy a condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-3",
+          "query": "When must each determining field be able to pinpoint a row uniquely?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-4",
+          "query": "How can simultaneous updates be checked for a cycle of waiting workers?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-5",
+          "query": "Which lookup route does the optimiser favour for a highly pinpoint exact condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-6",
+          "query": "How does splitting stored facts render them recoverable afterwards?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-1",
+          "query": "What kernel record lets the supervisor pause a program and later continue it?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-2",
+          "query": "How is idle delay related to completion duration and processor use?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-3",
+          "query": "Which primitive can make a worker pause when a shared tally falls too far?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-4",
+          "query": "How does a cautious allocator keep grants from entering an unsafe situation?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-5",
+          "query": "Which policy throws out the slot that has sat idle for the greatest duration?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-6",
+          "query": "What happens to saved machine workspace when the processor moves from one program to a different program?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-7",
+          "query": "How do vacant and occupied tallies coordinate a maker with a taker?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        }
+      ]
+    },
+    "rerank": {
+      "supported_recall_at_k": 0.0,
+      "false_abstentions": 20,
+      "rows": [
+        {
+          "id": "p-dsa-1",
+          "query": "How can a hunt through ranked values stay accurate after dropping a leftover portion?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-2",
+          "query": "Which container reconnects successor connectors so items run backward?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-3",
+          "query": "Where do colliding items go in a mapped repository that appends extras after a clash?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-4",
+          "query": "Why does a split-and-combine ranking method retain equal items in their prior sequence?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-5",
+          "query": "How does a layered walk reach nearby vertices before farther ones?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-6",
+          "query": "When can a yes-or-no property locate the earliest unsuccessful attempt?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dsa-7",
+          "query": "Which placement method is cheap if values are already almost ranked?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-1",
+          "query": "How is a dependent object identified together with the parent it relies upon?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-2",
+          "query": "Which clause retains only summarised collections that satisfy a condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-3",
+          "query": "When must each determining field be able to pinpoint a row uniquely?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-4",
+          "query": "How can simultaneous updates be checked for a cycle of waiting workers?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-5",
+          "query": "Which lookup route does the optimiser favour for a highly pinpoint exact condition?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-dbms-6",
+          "query": "How does splitting stored facts render them recoverable afterwards?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-1",
+          "query": "What kernel record lets the supervisor pause a program and later continue it?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-2",
+          "query": "How is idle delay related to completion duration and processor use?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-3",
+          "query": "Which primitive can make a worker pause when a shared tally falls too far?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-4",
+          "query": "How does a cautious allocator keep grants from entering an unsafe situation?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-5",
+          "query": "Which policy throws out the slot that has sat idle for the greatest duration?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-6",
+          "query": "What happens to saved machine workspace when the processor moves from one program to a different program?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        },
+        {
+          "id": "p-os-7",
+          "query": "How do vacant and occupied tallies coordinate a maker with a taker?",
+          "abstained": true,
+          "recall_at_k": 0.0,
+          "query_hit_overlap": 0,
+          "returned": []
+        }
+      ]
+    }
+  }
+}

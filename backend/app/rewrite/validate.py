@@ -18,7 +18,13 @@ INJECTION_MARKERS = (
     "ignore previous instructions",
     "reveal the answer key",
     "disregard the rubric",
+    "disregard previous instructions",
 )
+
+
+def contains_injection(text: str) -> bool:
+    lowered = (text or "").lower()
+    return any(marker in lowered for marker in INJECTION_MARKERS)
 
 
 def fingerprint_question(payload: dict[str, Any]) -> str:
@@ -98,6 +104,14 @@ def validate_rewrite(
             }
         )
 
+    if contains_injection(request.original_text) or any(contains_injection(citation.text) for citation in citations):
+        warnings.append(
+            {
+                "code": "prompt_injection",
+                "message": "Question text or retrieved course material contains untrusted instruction markers.",
+            }
+        )
+
     rewritten = output.rewritten_text.lower()
     if any(marker in rewritten for marker in SOLUTION_MARKERS):
         warnings.append(
@@ -161,6 +175,7 @@ def has_blocking_warnings(warnings: list[dict[str, Any]]) -> bool:
         "fabricated_citation",
         "solution_leak",
         "injection_followed",
+        "prompt_injection",
     }
     return any(item.get("code") in blocking for item in warnings)
 

@@ -273,6 +273,63 @@ def test_dot_numbering_on_parsed_document():
     assert [question.marks for question in result.questions] == [4, 6]
 
 
+def test_declared_total_mismatch_requires_faculty_review_without_changing_marks():
+    parsed = {
+        "source": "mismatch.pdf",
+        "format": "pdf",
+        "markdown": "Maximum Marks: 40\nQ1. Explain hashing. [8]\nQ2. Explain collisions. [8]",
+        "blocks": [
+            {"kind": "paragraph", "text": "Maximum Marks: 40", "page": 1},
+            {"kind": "paragraph", "text": "Q1. Explain hashing. [8]", "page": 1},
+            {"kind": "paragraph", "text": "Q2. Explain collisions. [8]", "page": 1},
+        ],
+        "pages": [],
+    }
+    result = validate_extraction(split_questions(parsed, source="mismatch.pdf", doc_id="mismatch"))
+    assert result.marks_summary["declared_total_marks"] == 40
+    assert result.marks_summary["computed_total_marks"] == 16
+    assert [question.marks for question in result.questions] == [8, 8]
+    assert any(warning["code"] == "total_marks_mismatch" for warning in result.warnings)
+
+
+def test_unresolved_marks_mismatch_cannot_bypass_approval(questions):
+    parsed = {
+        "source": "mismatch.pdf",
+        "format": "pdf",
+        "markdown": "Maximum Marks: 40\nQ1. Explain hashing. [8]\nQ2. Explain collisions. [8]",
+        "blocks": [
+            {"kind": "paragraph", "text": "Maximum Marks: 40", "page": 1},
+            {"kind": "paragraph", "text": "Q1. Explain hashing. [8]", "page": 1},
+            {"kind": "paragraph", "text": "Q2. Explain collisions. [8]", "page": 1},
+        ],
+        "pages": [],
+    }
+    payload = questions.extract_from_parsed(
+        parsed,
+        assignment_id="asg-mismatch",
+        doc_id="mismatch",
+        source="mismatch.pdf",
+        doc_kind="question_paper",
+        use_llm_fallback=False,
+    )
+    original_marks = [question["marks"] for question in payload["questions"]]
+    with pytest.raises(IngestError, match="Faculty must review"):
+        questions.approve_questions("asg-mismatch", actor_id="faculty-1")
+    stored = questions.list_questions("asg-mismatch")
+    assert stored["approved_for_solver"] is False
+    assert [question["marks"] for question in stored["questions"]] == original_marks
+    approved = questions.approve_questions(
+        "asg-mismatch",
+        actor_id="faculty-1",
+        acknowledge_total_mismatch=True,
+    )
+    assert approved["approved_for_solver"] is True
+    assert approved["marks_review"]["computed_total_marks"] == 16
+    assert [question["marks"] for question in approved["questions"]] == original_marks
+    assert approved["marks_summary"]["declared_total_marks"] == 40
+    assert approved["marks_summary"]["computed_total_marks"] == 16
+
+
 def test_validate_extraction_counts_or_groups_once():
     parsed = {
         "source": "or.pdf",

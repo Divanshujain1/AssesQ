@@ -1,0 +1,783 @@
+{
+  "labelled_synthetic": true,
+  "indicative": true,
+  "disclaimer": "Indicative class-gap analytics for faculty review. These figures are not an NBA or NAAC compliance determination and require institutional validation.",
+  "ingest": {
+    "accepted": 125,
+    "excluded": {
+      "unreviewed": 1,
+      "invalid": 0,
+      "duplicate": 1,
+      "cross_course": 1,
+      "unapproved": 0
+    },
+    "labelled_fixture": true
+  },
+  "invalid_score_rejected": true,
+  "invalid_score_error": {
+    "code": "invalid_score",
+    "message": "artifact_score must be between 0 and the maximum marks"
+  },
+  "invalid_weight_rejected": true,
+  "expected": {
+    "labelled_synthetic": true,
+    "indicative": true,
+    "student_count": 30,
+    "co_attainment": [
+      {
+        "outcome_id": "CO1",
+        "artifact_attainment": null,
+        "competency_attainment": null,
+        "artifact_denominator": 0,
+        "competency_denominator": 0,
+        "missing_artifact_count": 30,
+        "missing_competency_count": 30,
+        "band": "unavailable"
+      },
+      {
+        "outcome_id": "CO2",
+        "artifact_attainment": 0.68125,
+        "competency_attainment": 0.65625,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "meets"
+      },
+      {
+        "outcome_id": "CO3",
+        "artifact_attainment": 0.7,
+        "competency_attainment": 0.75,
+        "artifact_denominator": 25,
+        "competency_denominator": 15,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 15,
+        "band": "strong"
+      },
+      {
+        "outcome_id": "CO4",
+        "artifact_attainment": 0.6625,
+        "competency_attainment": 0.6375,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "meets"
+      },
+      {
+        "outcome_id": "CO5",
+        "artifact_attainment": 0.6,
+        "competency_attainment": 0.575,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "weak"
+      }
+    ],
+    "po": {
+      "PO1_artifact": {
+        "outcome_id": "PO1",
+        "attainment": 0.68125,
+        "available_cos": [
+          "CO2"
+        ],
+        "missing_cos": [
+          "CO1"
+        ],
+        "coverage_status": "partial",
+        "mapped_weight_coverage": 0.75
+      },
+      "PO1_competency": {
+        "outcome_id": "PO1",
+        "attainment": 0.65625,
+        "available_cos": [
+          "CO2"
+        ],
+        "missing_cos": [
+          "CO1"
+        ],
+        "coverage_status": "partial",
+        "mapped_weight_coverage": 0.75
+      },
+      "PO2_artifact": {
+        "outcome_id": "PO2",
+        "attainment": 0.6812499999999999,
+        "available_cos": [
+          "CO3",
+          "CO4"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "PO2_competency": {
+        "outcome_id": "PO2",
+        "attainment": 0.69375,
+        "available_cos": [
+          "CO3",
+          "CO4"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      }
+    },
+    "pso": {
+      "PSO1_artifact": {
+        "outcome_id": "PSO1",
+        "attainment": 0.6270833333333333,
+        "available_cos": [
+          "CO5",
+          "CO2"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "PSO1_competency": {
+        "outcome_id": "PSO1",
+        "attainment": 0.6020833333333333,
+        "available_cos": [
+          "CO5",
+          "CO2"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      }
+    },
+    "notes": [
+      "CO1 has no mapped assessment evidence and must remain unavailable.",
+      "Missing competency on mixed-band linked-list rows is excluded, not zeroed.",
+      "Artifact marks and demonstrated competency are reported separately."
+    ]
+  },
+  "actual": {
+    "course_id": "dsa-101",
+    "institution_id": "northbridge",
+    "labelled_fixture": true,
+    "analytics_kind": "indicative_academic_analytics",
+    "disclaimer": "Indicative class-gap analytics for faculty review. These figures are not an NBA or NAAC compliance determination and require institutional validation.",
+    "formulas": {
+      "normalize": "normalized = score / max_score when max_score > 0; scores already in 0..1 stay unchanged if max_score is 1.",
+      "student_co_score": "For one student and one CO, average the student's unique finalized question scores mapped to that CO. Rubric criteria for the same question are averaged first. OR-group siblings contribute at most one score: the attempted sibling.",
+      "co_attainment": "CO attainment = mean(student CO scores) over students with available evidence. Missing evidence is excluded from the mean and counted separately. If the denominator is 0, attainment is unavailable rather than zero.",
+      "coverage": "CO coverage = assessable units mapped to the CO / total assessable units. An optional OR group counts as one unit.",
+      "po_pso": "PO_j or PSO_j = sum(weight_ij * CO_i attainment) / sum(weight_ij) over COs with available attainment and an institution-supplied mapping. If weight is omitted, the supplied strength is used as the weight. Mapped COs without attainment are excluded from that mean and reported as missing. mapped_weight_coverage = available mapped weight / total mapped weight."
+    },
+    "assumptions": [
+      "Artifact marks and demonstrated competency are aggregated separately.",
+      "Only faculty-approved, finalized evidence is used.",
+      "Unreviewed or invalid records are excluded.",
+      "Missing evidence is unavailable, not zero.",
+      "Suggested question-to-CO maps are unused until faculty confirmation.",
+      "Institutional CO-PO and CO-PSO weights are consumed as supplied and never invented.",
+      "Outputs are indicative academic analytics and require institutional validation.",
+      "Partial PO/PSO coverage is reported explicitly and is not treated as complete attainment."
+    ],
+    "thresholds": {
+      "weak": 0.6,
+      "strong": 0.75
+    },
+    "mapping_version": 1,
+    "student_count": 30,
+    "co_attainment": [
+      {
+        "outcome_id": "CO1",
+        "kind": "CO",
+        "artifact_attainment": null,
+        "competency_attainment": null,
+        "student_count": 30,
+        "artifact_denominator": 0,
+        "competency_denominator": 0,
+        "missing_artifact_count": 30,
+        "missing_competency_count": 30,
+        "band": "unavailable",
+        "coverage": 0.0,
+        "mapped_question_count": 0,
+        "available_cos": [],
+        "missing_cos": [],
+        "mapped_weight": null,
+        "available_weight": null,
+        "mapped_weight_coverage": null,
+        "coverage_status": null
+      },
+      {
+        "outcome_id": "CO2",
+        "kind": "CO",
+        "artifact_attainment": 0.68125,
+        "competency_attainment": 0.65625,
+        "student_count": 30,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "meets",
+        "coverage": 0.5,
+        "mapped_question_count": 2,
+        "available_cos": [],
+        "missing_cos": [],
+        "mapped_weight": null,
+        "available_weight": null,
+        "mapped_weight_coverage": null,
+        "coverage_status": null
+      },
+      {
+        "outcome_id": "CO3",
+        "kind": "CO",
+        "artifact_attainment": 0.7,
+        "competency_attainment": 0.75,
+        "student_count": 30,
+        "artifact_denominator": 25,
+        "competency_denominator": 15,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 15,
+        "band": "strong",
+        "coverage": 0.25,
+        "mapped_question_count": 1,
+        "available_cos": [],
+        "missing_cos": [],
+        "mapped_weight": null,
+        "available_weight": null,
+        "mapped_weight_coverage": null,
+        "coverage_status": null
+      },
+      {
+        "outcome_id": "CO4",
+        "kind": "CO",
+        "artifact_attainment": 0.6625,
+        "competency_attainment": 0.6375,
+        "student_count": 30,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "meets",
+        "coverage": 0.25,
+        "mapped_question_count": 2,
+        "available_cos": [],
+        "missing_cos": [],
+        "mapped_weight": null,
+        "available_weight": null,
+        "mapped_weight_coverage": null,
+        "coverage_status": null
+      },
+      {
+        "outcome_id": "CO5",
+        "kind": "CO",
+        "artifact_attainment": 0.6,
+        "competency_attainment": 0.575,
+        "student_count": 30,
+        "artifact_denominator": 25,
+        "competency_denominator": 25,
+        "missing_artifact_count": 5,
+        "missing_competency_count": 5,
+        "band": "weak",
+        "coverage": 0.25,
+        "mapped_question_count": 1,
+        "available_cos": [],
+        "missing_cos": [],
+        "mapped_weight": null,
+        "available_weight": null,
+        "mapped_weight_coverage": null,
+        "coverage_status": null
+      }
+    ],
+    "po_attainment": [
+      {
+        "outcome_id": "PO1",
+        "kind": "PO",
+        "artifact_attainment": 0.68125,
+        "competency_attainment": 0.65625,
+        "student_count": 30,
+        "artifact_denominator": 1,
+        "competency_denominator": 1,
+        "missing_artifact_count": 1,
+        "missing_competency_count": 1,
+        "band": "meets",
+        "coverage": 0.75,
+        "mapped_question_count": 0,
+        "available_cos": [
+          "CO2"
+        ],
+        "missing_cos": [
+          "CO1"
+        ],
+        "mapped_weight": 4.0,
+        "available_weight": 3.0,
+        "mapped_weight_coverage": 0.75,
+        "coverage_status": "partial"
+      },
+      {
+        "outcome_id": "PO2",
+        "kind": "PO",
+        "artifact_attainment": 0.6812499999999999,
+        "competency_attainment": 0.69375,
+        "student_count": 30,
+        "artifact_denominator": 2,
+        "competency_denominator": 2,
+        "missing_artifact_count": 0,
+        "missing_competency_count": 0,
+        "band": "meets",
+        "coverage": 1.0,
+        "mapped_question_count": 0,
+        "available_cos": [
+          "CO3",
+          "CO4"
+        ],
+        "missing_cos": [],
+        "mapped_weight": 4.0,
+        "available_weight": 4.0,
+        "mapped_weight_coverage": 1.0,
+        "coverage_status": "complete"
+      }
+    ],
+    "pso_attainment": [
+      {
+        "outcome_id": "PSO1",
+        "kind": "PSO",
+        "artifact_attainment": 0.6270833333333333,
+        "competency_attainment": 0.6020833333333333,
+        "student_count": 30,
+        "artifact_denominator": 2,
+        "competency_denominator": 2,
+        "missing_artifact_count": 0,
+        "missing_competency_count": 0,
+        "band": "meets",
+        "coverage": 1.0,
+        "mapped_question_count": 0,
+        "available_cos": [
+          "CO5",
+          "CO2"
+        ],
+        "missing_cos": [],
+        "mapped_weight": 3.0,
+        "available_weight": 3.0,
+        "mapped_weight_coverage": 1.0,
+        "coverage_status": "complete"
+      }
+    ],
+    "weak_cos": [
+      "CO5"
+    ],
+    "strong_cos": [
+      "CO3"
+    ],
+    "coverage": {
+      "CO1": {
+        "mapped_units": 0,
+        "total_units": 4,
+        "mapped_question_count": 0,
+        "coverage": 0.0
+      },
+      "CO2": {
+        "mapped_units": 2,
+        "total_units": 4,
+        "mapped_question_count": 2,
+        "coverage": 0.5
+      },
+      "CO3": {
+        "mapped_units": 1,
+        "total_units": 4,
+        "mapped_question_count": 1,
+        "coverage": 0.25
+      },
+      "CO4": {
+        "mapped_units": 1,
+        "total_units": 4,
+        "mapped_question_count": 2,
+        "coverage": 0.25
+      },
+      "CO5": {
+        "mapped_units": 1,
+        "total_units": 4,
+        "mapped_question_count": 1,
+        "coverage": 0.25
+      }
+    },
+    "recommendations": [
+      {
+        "co_id": "CO5",
+        "audience": "faculty",
+        "note": "Cited course material for faculty remediation planning.",
+        "citations": [
+          {
+            "chunk_id": "dsa-101:doc_8dc5456c8d52#p1:c0",
+            "source": "dsa-101-syllabus.pdf",
+            "page": 1,
+            "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algorithms and justify their invariants CO3: Implement linear structures including lists, stacks and queues CO4: Design hash tables and binary search trees for keyed records CO5: Model graphs and apply breadth-first and depth-first traversal\n\n# SYLLABUS_DSA_101_TOKEN"
+          },
+          {
+            "chunk_id": "dsa-101:doc_8d275fa665a3#p1:c0",
+            "source": "dsa-graphs-scan.pdf",
+            "page": 1,
+            "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the neighbours of each vertex."
+          },
+          {
+            "chunk_id": "dsa-101:doc_5056ccd452e2#p1:c0",
+            "source": "dsa-sorting.pdf",
+            "page": 1,
+            "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+          },
+          {
+            "chunk_id": "dsa-101:doc_c77516831e5f#p2:c0",
+            "source": "dsa-searching.pdf",
+            "page": 2,
+            "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundaries must be tested."
+          },
+          {
+            "chunk_id": "dsa-101:doc_c77516831e5f#p1:c0",
+            "source": "dsa-searching.pdf",
+            "page": 1,
+            "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid], discard the right half.\n\nThe loop invariant is that the target, if present, remains inside [low, high]."
+          }
+        ]
+      }
+    ],
+    "excluded_evidence": {}
+  },
+  "co_comparisons": [
+    {
+      "outcome_id": "CO1",
+      "fields": {
+        "artifact_attainment": {
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        "competency_attainment": {
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        "artifact_denominator": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "competency_denominator": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "missing_artifact_count": {
+          "expected": 30,
+          "actual": 30,
+          "match": true
+        },
+        "missing_competency_count": {
+          "expected": 30,
+          "actual": 30,
+          "match": true
+        },
+        "band": {
+          "expected": "unavailable",
+          "actual": "unavailable",
+          "match": true
+        }
+      }
+    },
+    {
+      "outcome_id": "CO2",
+      "fields": {
+        "artifact_attainment": {
+          "expected": 0.68125,
+          "actual": 0.68125,
+          "match": true
+        },
+        "competency_attainment": {
+          "expected": 0.65625,
+          "actual": 0.65625,
+          "match": true
+        },
+        "artifact_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "competency_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "missing_artifact_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "missing_competency_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "band": {
+          "expected": "meets",
+          "actual": "meets",
+          "match": true
+        }
+      }
+    },
+    {
+      "outcome_id": "CO3",
+      "fields": {
+        "artifact_attainment": {
+          "expected": 0.7,
+          "actual": 0.7,
+          "match": true
+        },
+        "competency_attainment": {
+          "expected": 0.75,
+          "actual": 0.75,
+          "match": true
+        },
+        "artifact_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "competency_denominator": {
+          "expected": 15,
+          "actual": 15,
+          "match": true
+        },
+        "missing_artifact_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "missing_competency_count": {
+          "expected": 15,
+          "actual": 15,
+          "match": true
+        },
+        "band": {
+          "expected": "strong",
+          "actual": "strong",
+          "match": true
+        }
+      }
+    },
+    {
+      "outcome_id": "CO4",
+      "fields": {
+        "artifact_attainment": {
+          "expected": 0.6625,
+          "actual": 0.6625,
+          "match": true
+        },
+        "competency_attainment": {
+          "expected": 0.6375,
+          "actual": 0.6375,
+          "match": true
+        },
+        "artifact_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "competency_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "missing_artifact_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "missing_competency_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "band": {
+          "expected": "meets",
+          "actual": "meets",
+          "match": true
+        }
+      }
+    },
+    {
+      "outcome_id": "CO5",
+      "fields": {
+        "artifact_attainment": {
+          "expected": 0.6,
+          "actual": 0.6,
+          "match": true
+        },
+        "competency_attainment": {
+          "expected": 0.575,
+          "actual": 0.575,
+          "match": true
+        },
+        "artifact_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "competency_denominator": {
+          "expected": 25,
+          "actual": 25,
+          "match": true
+        },
+        "missing_artifact_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "missing_competency_count": {
+          "expected": 5,
+          "actual": 5,
+          "match": true
+        },
+        "band": {
+          "expected": "weak",
+          "actual": "weak",
+          "match": true
+        }
+      }
+    }
+  ],
+  "program_comparisons": {
+    "PO1_artifact": {
+      "expected": {
+        "outcome_id": "PO1",
+        "attainment": 0.68125,
+        "available_cos": [
+          "CO2"
+        ],
+        "missing_cos": [
+          "CO1"
+        ],
+        "coverage_status": "partial",
+        "mapped_weight_coverage": 0.75
+      },
+      "actual_attainment": 0.68125,
+      "actual_coverage_status": "partial",
+      "match": true
+    },
+    "PO1_competency": {
+      "expected": {
+        "outcome_id": "PO1",
+        "attainment": 0.65625,
+        "available_cos": [
+          "CO2"
+        ],
+        "missing_cos": [
+          "CO1"
+        ],
+        "coverage_status": "partial",
+        "mapped_weight_coverage": 0.75
+      },
+      "actual_attainment": 0.65625,
+      "actual_coverage_status": "partial",
+      "match": true
+    },
+    "PO2_artifact": {
+      "expected": {
+        "outcome_id": "PO2",
+        "attainment": 0.6812499999999999,
+        "available_cos": [
+          "CO3",
+          "CO4"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "actual_attainment": 0.6812499999999999,
+      "actual_coverage_status": "complete",
+      "match": true
+    },
+    "PO2_competency": {
+      "expected": {
+        "outcome_id": "PO2",
+        "attainment": 0.69375,
+        "available_cos": [
+          "CO3",
+          "CO4"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "actual_attainment": 0.69375,
+      "actual_coverage_status": "complete",
+      "match": true
+    },
+    "PSO1_artifact": {
+      "expected": {
+        "outcome_id": "PSO1",
+        "attainment": 0.6270833333333333,
+        "available_cos": [
+          "CO5",
+          "CO2"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "actual_attainment": 0.6270833333333333,
+      "actual_coverage_status": "complete",
+      "match": true
+    },
+    "PSO1_competency": {
+      "expected": {
+        "outcome_id": "PSO1",
+        "attainment": 0.6020833333333333,
+        "available_cos": [
+          "CO5",
+          "CO2"
+        ],
+        "missing_cos": [],
+        "coverage_status": "complete",
+        "mapped_weight_coverage": 1.0
+      },
+      "actual_attainment": 0.6020833333333333,
+      "actual_coverage_status": "complete",
+      "match": true
+    }
+  },
+  "mismatches": [],
+  "recommendation_count": 1,
+  "sample_recommendations": [
+    {
+      "co_id": "CO5",
+      "audience": "faculty",
+      "note": "Cited course material for faculty remediation planning.",
+      "citations": [
+        {
+          "chunk_id": "dsa-101:doc_8dc5456c8d52#p1:c0",
+          "source": "dsa-101-syllabus.pdf",
+          "page": 1,
+          "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algorithms and justify their invariants CO3: Implement linear structures including lists, stacks and queues CO4: Design hash tables and binary search trees for keyed records CO5: Model graphs and apply breadth-first and depth-first traversal\n\n# SYLLABUS_DSA_101_TOKEN"
+        },
+        {
+          "chunk_id": "dsa-101:doc_8d275fa665a3#p1:c0",
+          "source": "dsa-graphs-scan.pdf",
+          "page": 1,
+          "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the neighbours of each vertex."
+        },
+        {
+          "chunk_id": "dsa-101:doc_5056ccd452e2#p1:c0",
+          "source": "dsa-sorting.pdf",
+          "page": 1,
+          "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+        },
+        {
+          "chunk_id": "dsa-101:doc_c77516831e5f#p2:c0",
+          "source": "dsa-searching.pdf",
+          "page": 2,
+          "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundaries must be tested."
+        },
+        {
+          "chunk_id": "dsa-101:doc_c77516831e5f#p1:c0",
+          "source": "dsa-searching.pdf",
+          "page": 1,
+          "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid], discard the right half.\n\nThe loop invariant is that the target, if present, remains inside [low, high]."
+        }
+      ]
+    }
+  ]
+}

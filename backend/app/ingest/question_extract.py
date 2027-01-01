@@ -13,16 +13,19 @@ _MARK_PATTERNS = (
     re.compile(r"\bmarks?\s*[:=]\s*(\d+(?:\.\d+)?)\b", re.IGNORECASE),
 )
 _CODE_HINTS = re.compile(
-    r"\b(implement|write\s+(?:a\s+)?(?:python\s+)?(?:program|function|code)|pseudocode|"
+    r"\b(implement|write\s+(?:a\s+)?(?:python\s+)?(?:program|function|code)|"
+    r"write\s+(?:an?\s+)?sql(?:\s+query)?|sql\s+query|pseudocode|"
     r"source\s+code|leetcode|complexity of (?:your|the) (?:code|algorithm)|return the)\b",
     re.IGNORECASE,
 )
 _DESIGN_HINTS = re.compile(
-    r"\b(design|architecture|schema|uml|er\s+diagram|draw|flowchart|class\s+diagram)\b",
+    r"\b(design(?:\s+(?:a|an|the))?|architecture|uml|er\s+diagram|draw|flowchart|class\s+diagram)\b",
     re.IGNORECASE,
 )
+_SCHEMA_DESIGN = re.compile(r"\b(?:design|draw|propose)\b.{0,40}\bschema\b|\bschema\s+design\b", re.IGNORECASE)
 _WRITTEN_HINTS = re.compile(
-    r"\b(explain|describe|discuss|define|compare|prove|justify|what\s+is|why|derive|state)\b",
+    r"\b(explain|describe|discuss|define|compare|prove|justify|what\s+is|why|derive|state|"
+    r"trace|compute|calculate|debug|give\s+(?:one\s+|a\s+)?reason)\b",
     re.IGNORECASE,
 )
 
@@ -62,11 +65,16 @@ def extract_marks(text: str) -> float | None:
 def classify_question_type(text: str) -> str | None:
     body = text or ""
     code = bool(_CODE_HINTS.search(body) or "```" in body or re.search(r"^\s*(def |class |for |while |if )", body, re.MULTILINE))
-    design = bool(_DESIGN_HINTS.search(body))
+    design = bool(_DESIGN_HINTS.search(body) or _SCHEMA_DESIGN.search(body))
     written = bool(_WRITTEN_HINTS.search(body))
     if code and not design:
         return "code"
-    if design and not code:
+    if design and not code and not written:
+        return "design"
+    if design and written and not code:
+        # Prefer written when the item asks to explain or define a schema rather than produce one.
+        if re.search(r"^\s*(explain|describe|discuss|define|compare|justify|state)\b", body, re.IGNORECASE):
+            return "written"
         return "design"
     if code and design:
         return "code"

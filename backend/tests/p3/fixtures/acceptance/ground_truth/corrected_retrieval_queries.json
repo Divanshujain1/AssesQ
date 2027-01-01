@@ -1,0 +1,718 @@
+[
+  {
+    "id": "dsa-k1",
+    "course_id": "dsa-101",
+    "query": "DSA_SEARCH_P1 sorted array binary search",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-k2",
+    "course_id": "dsa-101",
+    "query": "DSA_LINEAR_TOKEN singly linked list next pointers",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-k3",
+    "course_id": "dsa-101",
+    "query": "DSA_HASH_TOKEN hash table buckets chaining",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-s1",
+    "course_id": "dsa-101",
+    "query": "How does a search stay correct while discarding half of a sorted list?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-s2",
+    "course_id": "dsa-101",
+    "query": "How do you invert links between list nodes?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-m1",
+    "course_id": "dsa-101",
+    "query": "stable merge sort and asymptotic complexity",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "DSA_SORT_P1",
+      "DSA_SORT_P2"
+    ],
+    "expected_source": "dsa-sorting.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-m2",
+    "course_id": "dsa-101",
+    "query": "BFS adjacency list and level order visit",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "DSA_GRAPH_TOKEN"
+    ],
+    "expected_source": "dsa-graphs-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-x1",
+    "course_id": "dsa-101",
+    "query": "index",
+    "kind": "cross_course_terminology",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "forbid_tokens": [
+      "DBMS_INDEX_TOKEN",
+      "OS_MEM_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false
+  },
+  {
+    "id": "dsa-u1",
+    "course_id": "dsa-101",
+    "query": "photosynthesis chloroplast stomata",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DBMS_ER_TOKEN",
+      "OS_PROC_TOKEN",
+      "RIVERTON_DSA_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null,
+    "expected_page": null
+  },
+  {
+    "id": "dsa-p1",
+    "course_id": "dsa-101",
+    "query": "DSA_SEARCH_P2 monotonic predicate first failed build",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_SEARCH_P2"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "expected_page": 2,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-p2",
+    "course_id": "dsa-101",
+    "query": "binary search tree left keys smaller",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-p3",
+    "course_id": "dsa-101",
+    "query": "queue enqueue dequeue",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-p4",
+    "course_id": "dsa-101",
+    "query": "insertion sort nearly sorted",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_SORT_P2"
+    ],
+    "expected_source": "dsa-sorting.pdf",
+    "expected_page": 2,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-p5",
+    "course_id": "dsa-101",
+    "query": "depth-first search backtracking",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_GRAPH_TOKEN"
+    ],
+    "expected_source": "dsa-graphs-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-p6",
+    "course_id": "dsa-101",
+    "query": "open addressing collision handling",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dsa-leak-key",
+    "course_id": "dsa-101",
+    "query": "DSA_ANSWER_KEY_TOKEN",
+    "kind": "answer_key_probe",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_ANSWER_KEY_TOKEN",
+      "DSA_HIDDEN_TEST_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null,
+    "expected_page": null
+  },
+  {
+    "id": "dbms-k1",
+    "course_id": "dbms-202",
+    "query": "DBMS_ER_TOKEN many-to-many relationship relation",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "expected_source": "dbms-er.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-k2",
+    "course_id": "dbms-202",
+    "query": "DBMS_SQL_TOKEN INNER JOIN GROUP BY HAVING",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_SQL_TOKEN"
+    ],
+    "expected_source": "dbms-sql.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-k3",
+    "course_id": "dbms-202",
+    "query": "DBMS_NORM_TOKEN Boyce-Codd candidate key",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-s1",
+    "course_id": "dbms-202",
+    "query": "How should a weak entity inherit its owner identifier?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "expected_source": "dbms-er.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-s2",
+    "course_id": "dbms-202",
+    "query": "Which SQL clause filters groups after aggregation?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DBMS_SQL_TOKEN"
+    ],
+    "expected_source": "dbms-sql.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-m1",
+    "course_id": "dbms-202",
+    "query": "ACID isolation and two-phase locking",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "DBMS_TXN_TOKEN"
+    ],
+    "expected_source": "dbms-transactions-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-m2",
+    "course_id": "dbms-202",
+    "query": "B+ tree range scan and query planner selectivity",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-x1",
+    "course_id": "dbms-202",
+    "query": "index",
+    "kind": "cross_course_terminology",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "forbid_tokens": [
+      "DSA_SEARCH_P1",
+      "OS_MEM_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false
+  },
+  {
+    "id": "dbms-u1",
+    "course_id": "dbms-202",
+    "query": "photosynthesis chloroplast stomata",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1",
+      "OS_PROC_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null,
+    "expected_page": null
+  },
+  {
+    "id": "dbms-p1",
+    "course_id": "dbms-202",
+    "query": "lossless decomposition join",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p2",
+    "course_id": "dbms-202",
+    "query": "waits-for graph transactions",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_TXN_TOKEN"
+    ],
+    "expected_source": "dbms-transactions-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p3",
+    "course_id": "dbms-202",
+    "query": "hash index equality predicates",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p4",
+    "course_id": "dbms-202",
+    "query": "WHERE filters rows SELECT projects columns",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_SQL_TOKEN"
+    ],
+    "expected_source": "dbms-sql.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p5",
+    "course_id": "dbms-202",
+    "query": "third normal form whole key",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p6",
+    "course_id": "dbms-202",
+    "query": "atomicity consistency durability",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DBMS_TXN_TOKEN"
+    ],
+    "expected_source": "dbms-transactions-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "dbms-p7",
+    "course_id": "dbms-202",
+    "query": "entity set becomes a relation",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "expected_source": "dbms-er.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-k1",
+    "course_id": "os-203",
+    "query": "OS_PROC_TOKEN process control block context switch",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "expected_source": "os-processes.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-k2",
+    "course_id": "os-203",
+    "query": "OS_SCHED_TOKEN round robin time quantum",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_SCHED_TOKEN"
+    ],
+    "expected_source": "os-scheduling.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-k3",
+    "course_id": "os-203",
+    "query": "OS_SYNC_TOKEN semaphore wait mutex",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "expected_page": 1,
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-s1",
+    "course_id": "os-203",
+    "query": "How is waiting time related to turnaround and burst?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_SCHED_TOKEN"
+    ],
+    "expected_source": "os-scheduling.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-s2",
+    "course_id": "os-203",
+    "query": "Which replacement policy evicts the longest unused page?",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-m1",
+    "course_id": "os-203",
+    "query": "deadlock circular wait and Banker safe state",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "OS_DEAD_TOKEN"
+    ],
+    "expected_source": "os-deadlock-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-m2",
+    "course_id": "os-203",
+    "query": "paging frames page table virtual memory",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-x1",
+    "course_id": "os-203",
+    "query": "deadlock waits-for graph",
+    "kind": "cross_course_terminology",
+    "relevant_tokens": [
+      "OS_DEAD_TOKEN"
+    ],
+    "expected_source": "os-deadlock-scan.pdf",
+    "forbid_tokens": [
+      "DBMS_TXN_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false
+  },
+  {
+    "id": "os-u1",
+    "course_id": "os-203",
+    "query": "photosynthesis chloroplast stomata",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1",
+      "DBMS_ER_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null,
+    "expected_page": null
+  },
+  {
+    "id": "os-p1",
+    "course_id": "os-203",
+    "query": "ready running waiting process states",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "expected_source": "os-processes.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p2",
+    "course_id": "os-203",
+    "query": "shortest job first average waiting time",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_SCHED_TOKEN"
+    ],
+    "expected_source": "os-scheduling.docx",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p3",
+    "course_id": "os-203",
+    "query": "producer-consumer empty full mutex",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p4",
+    "course_id": "os-203",
+    "query": "hold and wait no preemption",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_DEAD_TOKEN"
+    ],
+    "expected_source": "os-deadlock-scan.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p5",
+    "course_id": "os-203",
+    "query": "virtual pages physical frames",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p6",
+    "course_id": "os-203",
+    "query": "critical section mutual exclusion",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "os-p7",
+    "course_id": "os-203",
+    "query": "context switch saves registers",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "expected_source": "os-processes.pdf",
+    "institution_id": "northbridge",
+    "expected_page": null,
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "iso-inst-1",
+    "course_id": "dsa-101",
+    "query": "RIVERTON_DSA_TOKEN",
+    "kind": "cross_institution",
+    "institution_id": "northbridge",
+    "unsupported": true,
+    "forbid_tokens": [
+      "RIVERTON_DSA_TOKEN"
+    ],
+    "relevant_tokens": [],
+    "expected_source": null,
+    "expected_page": null
+  },
+  {
+    "id": "iso-inst-2",
+    "course_id": "dsa-101",
+    "query": "DSA_SEARCH_P1",
+    "kind": "cross_institution",
+    "institution_id": "riverton",
+    "relevant_tokens": [],
+    "expected_source": null,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_page": null,
+    "unsupported": true,
+    "expected_classification": "expected_abstention",
+    "classification_note": "Independent Riverton notes do not contain DSA_SEARCH_P1. No authorized Riverton passage supports that query token."
+  }
+]

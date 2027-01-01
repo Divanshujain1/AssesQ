@@ -7,6 +7,7 @@ import uuid
 from pathlib import Path
 from typing import Any
 
+from app.rewrite.citation_guard import resolve_indexed_citations
 from app.rewrite.errors import RewriteError
 from app.rewrite.rag_context import retrieve_rewrite_context
 from app.rewrite.sandbox_bridge import verify_expected_outputs
@@ -49,6 +50,7 @@ class VariantService:
             )
         if request.source_fingerprint != request.current_fingerprint:
             raise RewriteError("stale_source", "Source revision changed; stale variants cannot be generated.")
+        approved_citations = list(request.citations)
         if request.source_kind == "rewrite" and request.rewrite_proposal_id:
             proposal = get_rewrite_service().require_approved(request.rewrite_proposal_id)
             if proposal.rewritten_text.strip() != request.text.strip():
@@ -56,6 +58,13 @@ class VariantService:
                     "stale_source",
                     "Rewrite text no longer matches the approved revision.",
                 )
+            if proposal.source_fingerprint != request.source_fingerprint:
+                raise RewriteError(
+                    "stale_source",
+                    "Rewrite source revision no longer matches the approved proposal.",
+                )
+            if proposal.citations:
+                approved_citations = list(proposal.citations)
 
         live = retrieve_rewrite_context(
             course_id=request.course_id,
@@ -64,19 +73,15 @@ class VariantService:
             actor_id=request.actor_id,
             actor_role="faculty",
         )
-        live_ids = {item.chunk_id for item in live}
-        if request.citations:
-            bad = [citation.chunk_id for citation in request.citations if citation.chunk_id not in live_ids]
-            if bad:
-                raise RewriteError(
-                    "fabricated_citation",
-                    "Source citations are not present in the current course retrieval.",
-                    details={"chunk_ids": bad},
-                )
-            citations = request.citations
+        if approved_citations:
+            citations = resolve_indexed_citations(
+                approved_citations,
+                course_id=request.course_id,
+                institution_id=request.institution_id,
+            )
         else:
             citations = live
-        retrieved_ids = live_ids or {citation.chunk_id for citation in citations}
+        retrieved_ids = {citation.chunk_id for citation in citations}
 
         accepted: list[VariantRecord] = []
         rejected: list[dict[str, Any]] = []

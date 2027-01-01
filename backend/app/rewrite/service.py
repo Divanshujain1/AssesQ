@@ -14,6 +14,7 @@ from app.rewrite.rewriter import generate_rewrite
 from app.rewrite.schemas import RewriteProposal, RewriteRequest
 from app.rewrite.store import RewriteStore
 from app.rewrite.validate import (
+    contains_injection,
     fingerprint_question,
     has_blocking_warnings,
     is_parent_heading,
@@ -52,6 +53,12 @@ class RewriteService:
             actor_id=request.actor_id,
             actor_role="faculty" if request.actor_role == "agent" else request.actor_role,
         )
+        if contains_injection(request.original_text) or any(contains_injection(citation.text) for citation in citations):
+            raise RewriteError(
+                "prompt_injection",
+                "Rewrite rejected suspicious instruction markers in the question or retrieved course material.",
+                details={"faculty_review_required": True},
+            )
         report_summary = (
             f"source={report.source} mock={report.labelled_mock} "
             f"R={report.resilience_score} band={report.vulnerability_band}"

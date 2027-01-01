@@ -11,8 +11,18 @@ from app.rag.store import get_store
 _TOKEN_RE = re.compile(r"[a-z0-9_]+")
 
 
+def _canonical(token: str) -> str:
+    """Conservative singular form so index matches indexes. Not a full stemmer."""
+    for suffix in ("ing", "ed", "es", "s"):
+        if token.endswith(suffix):
+            stem = token[: -len(suffix)]
+            if len(stem) >= 4:
+                return stem
+    return token
+
+
 def tokenize(text: str) -> list[str]:
-    return _TOKEN_RE.findall((text or "").lower())
+    return [_canonical(token) for token in _TOKEN_RE.findall((text or "").lower())]
 
 
 class BM25:

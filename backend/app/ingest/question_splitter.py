@@ -272,6 +272,17 @@ def split_questions(
             paper_lines.append(stripped)
             continue
 
+        # A wrapped line can end with an operator or hyphen. The next numeric token
+        # is then a continuation of the current item, not a new question.
+        if (
+            start
+            and current is not None
+            and start["style"] == "numeric_dot"
+            and current_lines
+            and current_lines[-1].rstrip()[-1:] in {"-", "+", "*", "/", "=", "<", ">"}
+        ):
+            start = None
+
         if start:
             started = True
             flush()

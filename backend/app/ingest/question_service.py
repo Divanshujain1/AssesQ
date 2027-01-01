@@ -114,15 +114,44 @@ class QuestionService:
         self.store.upsert_assignment(assignment_id, row)
         return updated
 
-    def approve_questions(self, assignment_id: str, *, actor_id: str) -> dict[str, Any]:
+    def approve_questions(
+        self,
+        assignment_id: str,
+        *,
+        actor_id: str,
+        acknowledge_total_mismatch: bool = False,
+    ) -> dict[str, Any]:
         if not (actor_id or "").strip():
             raise IngestError("invalid_actor", "Faculty actor_id is required to approve questions.")
         row = self.list_questions(assignment_id)
+        mismatch = next(
+            (warning for warning in row.get("warnings") or [] if warning.get("code") == "total_marks_mismatch"),
+            None,
+        )
+        summary = row.get("marks_summary") or {}
+        if mismatch and not acknowledge_total_mismatch:
+            raise IngestError(
+                "marks_review_required",
+                "Declared and computed paper totals disagree. Faculty must review the inconsistency before approval.",
+                details={
+                    "declared_total_marks": summary.get("declared_total_marks"),
+                    "computed_total_marks": summary.get("computed_total_marks"),
+                    "warning": mismatch,
+                },
+            )
         for question in row["questions"]:
             if question.get("review_status") == "rejected":
                 raise IngestError("rejected_question", "Rejected questions cannot be approved for solving.")
             question["review_status"] = "approved"
             question["needs_review"] = False
+        if mismatch:
+            # Faculty acknowledgement records review. It does not rewrite extracted marks.
+            row["marks_review"] = {
+                "acknowledged_total_mismatch": True,
+                "actor_id": actor_id,
+                "declared_total_marks": summary.get("declared_total_marks"),
+                "computed_total_marks": summary.get("computed_total_marks"),
+            }
         row["approved_for_solver"] = True
         row["status"] = "approved"
         row["approved_by"] = actor_id

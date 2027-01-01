@@ -15,6 +15,7 @@ backend/data/ingest/
 backend/data/rewrite/
 backend/data/variants/
 backend/data/outcomes/
+backend/data/p3_acceptance_runtime/
 backend/tests/p3/results/
 AssessIQ_10day_plan.zip
 MASTER_PLAN.md
