@@ -1,0 +1,242 @@
+[
+  {
+    "id": "p-dsa-1",
+    "course_id": "dsa-101",
+    "query": "How can a hunt through ranked values stay accurate after dropping a leftover portion?",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-2",
+    "course_id": "dsa-101",
+    "query": "Which container reconnects successor connectors so items run backward?",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-3",
+    "course_id": "dsa-101",
+    "query": "Where do colliding items go in a mapped repository that appends extras after a clash?",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-4",
+    "course_id": "dsa-101",
+    "query": "Why does a split-and-combine ranking method retain equal items in their prior sequence?",
+    "relevant_tokens": [
+      "DSA_SORT_P1"
+    ],
+    "expected_source": "dsa-sorting.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-5",
+    "course_id": "dsa-101",
+    "query": "How does a layered walk reach nearby vertices before farther ones?",
+    "relevant_tokens": [
+      "DSA_GRAPH_TOKEN"
+    ],
+    "expected_source": "dsa-graphs-scan.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-6",
+    "course_id": "dsa-101",
+    "query": "When can a yes-or-no property locate the earliest unsuccessful attempt?",
+    "relevant_tokens": [
+      "DSA_SEARCH_P2"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dsa-7",
+    "course_id": "dsa-101",
+    "query": "Which placement method is cheap if values are already almost ranked?",
+    "relevant_tokens": [
+      "DSA_SORT_P2"
+    ],
+    "expected_source": "dsa-sorting.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-1",
+    "course_id": "dbms-202",
+    "query": "How is a dependent object identified together with the parent it relies upon?",
+    "relevant_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "expected_source": "dbms-er.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-2",
+    "course_id": "dbms-202",
+    "query": "Which clause retains only summarised collections that satisfy a condition?",
+    "relevant_tokens": [
+      "DBMS_SQL_TOKEN"
+    ],
+    "expected_source": "dbms-sql.docx",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-3",
+    "course_id": "dbms-202",
+    "query": "When must each determining field be able to pinpoint a row uniquely?",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-4",
+    "course_id": "dbms-202",
+    "query": "How can simultaneous updates be checked for a cycle of waiting workers?",
+    "relevant_tokens": [
+      "DBMS_TXN_TOKEN"
+    ],
+    "expected_source": "dbms-transactions-scan.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-5",
+    "course_id": "dbms-202",
+    "query": "Which lookup route does the optimiser favour for a highly pinpoint exact condition?",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-dbms-6",
+    "course_id": "dbms-202",
+    "query": "How does splitting stored facts render them recoverable afterwards?",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-1",
+    "course_id": "os-203",
+    "query": "What kernel record lets the supervisor pause a program and later continue it?",
+    "relevant_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "expected_source": "os-processes.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-2",
+    "course_id": "os-203",
+    "query": "How is idle delay related to completion duration and processor use?",
+    "relevant_tokens": [
+      "OS_SCHED_TOKEN"
+    ],
+    "expected_source": "os-scheduling.docx",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-3",
+    "course_id": "os-203",
+    "query": "Which primitive can make a worker pause when a shared tally falls too far?",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-4",
+    "course_id": "os-203",
+    "query": "How does a cautious allocator keep grants from entering an unsafe situation?",
+    "relevant_tokens": [
+      "OS_DEAD_TOKEN"
+    ],
+    "expected_source": "os-deadlock-scan.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-5",
+    "course_id": "os-203",
+    "query": "Which policy throws out the slot that has sat idle for the greatest duration?",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-6",
+    "course_id": "os-203",
+    "query": "What happens to saved machine workspace when the processor moves from one program to a different program?",
+    "relevant_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "expected_source": "os-processes.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "p-os-7",
+    "course_id": "os-203",
+    "query": "How do vacant and occupied tallies coordinate a maker with a taker?",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "kind": "paraphrase"
+  }
+]

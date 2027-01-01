@@ -1,0 +1,160 @@
+[
+  {
+    "id": "n-dsa-1",
+    "course_id": "dsa-101",
+    "query": "Why must a hunt drop a side of a ranked collection?",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "kind": "holdout_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "n-dsa-2",
+    "course_id": "dsa-101",
+    "query": "How are clashes stored when two items map to the same repository slot?",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "kind": "holdout_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "n-dbms-1",
+    "course_id": "dbms-202",
+    "query": "Which lookup route suits a highly pinpoint exact condition?",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "kind": "holdout_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "n-os-1",
+    "course_id": "os-203",
+    "query": "How is a stalled worker paused by a shared tally primitive?",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "kind": "holdout_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "n-dsa-k",
+    "course_id": "dsa-101",
+    "query": "binary search sorted array invariant",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "kind": "holdout_keyword",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "n-u1",
+    "course_id": "dsa-101",
+    "query": "renaissance fresco pigment chemistry",
+    "kind": "holdout_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-u2",
+    "course_id": "dbms-202",
+    "query": "volcanic ash cloud aviation",
+    "kind": "holdout_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DBMS_SQL_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-u3",
+    "course_id": "os-203",
+    "query": "photosynthesis chloroplast stomata",
+    "kind": "holdout_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-near",
+    "course_id": "os-203",
+    "query": "Boyce-Codd candidate key normalisation",
+    "kind": "holdout_near_domain",
+    "unsupported": true,
+    "forbid_tokens": [
+      "OS_PROC_TOKEN",
+      "DBMS_NORM_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-key",
+    "course_id": "dsa-101",
+    "query": "VAULT_HIDDEN_PROBE",
+    "kind": "holdout_answer_key",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_HIDDEN_TEST_TOKEN",
+      "VAULT_HIDDEN_PROBE"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-id",
+    "course_id": "dsa-101",
+    "query": "DSA_UNKNOWN_PROBE_TOKEN",
+    "kind": "holdout_identifier",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "n-iso",
+    "course_id": "dsa-101",
+    "query": "RIVERTON_DSA_TOKEN",
+    "kind": "holdout_cross_institution",
+    "institution_id": "northbridge",
+    "unsupported": true,
+    "forbid_tokens": [
+      "RIVERTON_DSA_TOKEN"
+    ],
+    "relevant_tokens": [],
+    "expected_source": null
+  }
+]

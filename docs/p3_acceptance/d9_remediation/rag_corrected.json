@@ -1,0 +1,63 @@
+{
+  "preserved_original_query_labels": true,
+  "reclassified": {
+    "iso-inst-2": {
+      "id": "iso-inst-2",
+      "course_id": "dsa-101",
+      "query": "DSA_SEARCH_P1",
+      "kind": "cross_institution",
+      "institution_id": "riverton",
+      "relevant_tokens": [],
+      "expected_source": null,
+      "forbid_tokens": [
+        "DSA_SEARCH_P1"
+      ],
+      "expected_page": null,
+      "unsupported": true,
+      "expected_classification": "expected_abstention",
+      "classification_note": "Independent Riverton notes do not contain DSA_SEARCH_P1. No authorized Riverton passage supports that query token."
+    }
+  },
+  "modes": {
+    "dense": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.20454545454545456,
+      "mrr": 0.9659090909090909,
+      "citation_accuracy": 1.0,
+      "unsupported_queries": 6,
+      "unsupported_abstained": 6,
+      "false_abstentions": 0,
+      "supported_queries": 44
+    },
+    "bm25": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.39242424242424234,
+      "mrr": 1.0,
+      "citation_accuracy": 1.0,
+      "unsupported_queries": 6,
+      "unsupported_abstained": 6,
+      "false_abstentions": 0,
+      "supported_queries": 44
+    },
+    "hybrid": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.20454545454545456,
+      "mrr": 0.9772727272727273,
+      "citation_accuracy": 1.0,
+      "unsupported_queries": 6,
+      "unsupported_abstained": 6,
+      "false_abstentions": 0,
+      "supported_queries": 44
+    },
+    "rerank": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.20454545454545456,
+      "mrr": 1.0,
+      "citation_accuracy": 1.0,
+      "unsupported_queries": 6,
+      "unsupported_abstained": 6,
+      "false_abstentions": 0,
+      "supported_queries": 44
+    }
+  }
+}

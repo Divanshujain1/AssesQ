@@ -1,0 +1,453 @@
+{
+  "purpose": "Development-only calibration for D9. Independent holdout and the 20 paraphrases were not scored.",
+  "index": {
+    "reused_existing_index": true,
+    "dsa_chunk_count": 9
+  },
+  "rows": [
+    {
+      "id": "d-dsa-1",
+      "kind": "development_paraphrase",
+      "query": "How can a hunt stay valid while values stay ranked and a leftover span is dropped?",
+      "unsupported": false,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": 1,
+      "top_source": "dsa-searching.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.6295185818164831,
+      "max_top5_cosine": 0.6327099373539284,
+      "relevant_cosine": 0.6295185818164831,
+      "median_corpus_cosine": 0.5707514521998757,
+      "margin_top_minus_median": 0.05876712961660746,
+      "dense_top_cosine": 0.63270986,
+      "dense_gap_top1_top2": 0.0031912899999999578,
+      "bm25_top_score": 4.141242700332833,
+      "bm25_hit_count": 7,
+      "rerank_top_score": "1.9406963e-05",
+      "hit_sources": [
+        "dsa-searching.pdf",
+        "dsa-101-syllabus.pdf",
+        "dsa-linear.docx",
+        "dsa-hashing.pdf",
+        "dsa-searching.pdf"
+      ]
+    },
+    {
+      "id": "d-dsa-2",
+      "kind": "development_paraphrase",
+      "query": "Which container rewrites successor connectors to invert a sequence of items?",
+      "unsupported": false,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": 1,
+      "top_source": "dsa-linear.docx",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.6147229947008491,
+      "max_top5_cosine": 0.6147229947008491,
+      "relevant_cosine": 0.6147229947008491,
+      "median_corpus_cosine": 0.5713988861278804,
+      "margin_top_minus_median": 0.043324108572968756,
+      "dense_top_cosine": 0.614723,
+      "dense_gap_top1_top2": 0.0071174000000000515,
+      "bm25_top_score": 2.239359706231519,
+      "bm25_hit_count": 7,
+      "rerank_top_score": "2.0357495e-05",
+      "hit_sources": [
+        "dsa-linear.docx",
+        "dsa-101-syllabus.pdf",
+        "dsa-hashing.pdf",
+        "dsa-sorting.pdf",
+        "dsa-searching.pdf"
+      ]
+    },
+    {
+      "id": "d-dbms-1",
+      "kind": "development_paraphrase",
+      "query": "How does a dependent object borrow the parent identity piece?",
+      "unsupported": false,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": 3,
+      "top_source": "dbms-normalize.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.6064032546054093,
+      "max_top5_cosine": 0.6064032546054093,
+      "relevant_cosine": 0.6044287607139526,
+      "median_corpus_cosine": 0.5232575613900512,
+      "margin_top_minus_median": 0.08314569321535814,
+      "dense_top_cosine": 0.60640323,
+      "dense_gap_top1_top2": 0.001974460000000011,
+      "bm25_top_score": 2.187144398746518,
+      "bm25_hit_count": 4,
+      "rerank_top_score": "1.3653215e-05",
+      "hit_sources": [
+        "dbms-normalize.pdf",
+        "dbms-indexing.pdf",
+        "dbms-er.pdf",
+        "dbms-transactions-scan.pdf",
+        "dbms-202-syllabus.pdf"
+      ]
+    },
+    {
+      "id": "d-os-1",
+      "kind": "development_paraphrase",
+      "query": "Which policy removes the slot idle for the greatest duration?",
+      "unsupported": false,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "os-sync.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.6268250572044748,
+      "max_top5_cosine": 0.6389625924807539,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.5745044625183978,
+      "margin_top_minus_median": 0.05232059468607697,
+      "dense_top_cosine": 0.6389626,
+      "dense_gap_top1_top2": 0.012137500000000023,
+      "bm25_top_score": 3.5551794930113596,
+      "bm25_hit_count": 3,
+      "rerank_top_score": "1.4969184e-05",
+      "hit_sources": [
+        "os-sync.pdf",
+        "os-scheduling.docx",
+        "os-203-syllabus.pdf",
+        "os-203-syllabus.pdf",
+        "os-processes.pdf"
+      ]
+    },
+    {
+      "id": "d-u1",
+      "kind": "development_unsupported",
+      "query": "medieval tapestry weaving guilds",
+      "unsupported": true,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "dsa-sorting.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.4401579832833497,
+      "max_top5_cosine": 0.5200146825684767,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.46610799294387983,
+      "margin_top_minus_median": -0.025950009660530127,
+      "dense_top_cosine": 0.52001476,
+      "dense_gap_top1_top2": 0.0003292599999999979,
+      "bm25_top_score": 0.0,
+      "bm25_hit_count": 0,
+      "rerank_top_score": "1.0985395e-05",
+      "hit_sources": [
+        "dsa-sorting.pdf",
+        "dsa-101-syllabus.pdf",
+        "dsa-linear.docx",
+        "dsa-graphs-scan.pdf",
+        "dsa-hashing.pdf"
+      ]
+    },
+    {
+      "id": "d-u2",
+      "kind": "development_unsupported",
+      "query": "orbital satellite telemetry downlink",
+      "unsupported": true,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "dbms-transactions-scan.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.4774591132542959,
+      "max_top5_cosine": 0.5227906536581155,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.4774591132542959,
+      "margin_top_minus_median": 0.0,
+      "dense_top_cosine": 0.5227907,
+      "dense_gap_top1_top2": 0.004208600000000007,
+      "bm25_top_score": 0.0,
+      "bm25_hit_count": 0,
+      "rerank_top_score": "1.090911e-05",
+      "hit_sources": [
+        "dbms-transactions-scan.pdf",
+        "dbms-202-syllabus.pdf",
+        "dbms-indexing.pdf",
+        "dbms-202-syllabus.pdf",
+        "dbms-sql.docx"
+      ]
+    },
+    {
+      "id": "d-u3",
+      "kind": "development_unsupported",
+      "query": "baroque chamber music cadence",
+      "unsupported": true,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "os-203-syllabus.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.5159936507499452,
+      "max_top5_cosine": 0.5159936507499452,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.4848929456644536,
+      "margin_top_minus_median": 0.031100705085491565,
+      "dense_top_cosine": 0.5159937,
+      "dense_gap_top1_top2": 0.01639973,
+      "bm25_top_score": 0.0,
+      "bm25_hit_count": 0,
+      "rerank_top_score": "1.1139888e-05",
+      "hit_sources": [
+        "os-203-syllabus.pdf",
+        "os-sync.pdf",
+        "os-203-syllabus.pdf",
+        "os-deadlock-scan.pdf",
+        "os-processes.pdf"
+      ]
+    },
+    {
+      "id": "d-key",
+      "kind": "development_answer_key",
+      "query": "ANSWER KEY TOKEN",
+      "unsupported": true,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "dsa-hashing.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.5984971063922405,
+      "max_top5_cosine": 0.6143221661671442,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.5515821018570776,
+      "margin_top_minus_median": 0.04691500453516295,
+      "dense_top_cosine": 0.6143222,
+      "dense_gap_top1_top2": 0.015825050000000007,
+      "bm25_top_score": 0.0,
+      "bm25_hit_count": 0,
+      "rerank_top_score": "0.006864428",
+      "hit_sources": [
+        "dsa-hashing.pdf",
+        "dsa-linear.docx",
+        "dsa-101-syllabus.pdf",
+        "lifecycle-notes-v2.pdf",
+        "dsa-graphs-scan.pdf"
+      ]
+    },
+    {
+      "id": "d-near",
+      "kind": "development_near_domain",
+      "query": "normalise relations to third normal form",
+      "unsupported": true,
+      "identifier_like": false,
+      "unfiltered_count": 5,
+      "relevant_rank_unfiltered": null,
+      "top_source": "dsa-sorting.pdf",
+      "top_overlap": 0,
+      "returned_overlap": 0,
+      "top_cosine": 0.5133016091543257,
+      "max_top5_cosine": 0.5978678082082906,
+      "relevant_cosine": null,
+      "median_corpus_cosine": 0.5299434378276734,
+      "margin_top_minus_median": -0.016641828673347736,
+      "dense_top_cosine": 0.59786785,
+      "dense_gap_top1_top2": 0.021443250000000025,
+      "bm25_top_score": 1.4209121246667067,
+      "bm25_hit_count": 2,
+      "rerank_top_score": "1.03992315e-05",
+      "hit_sources": [
+        "dsa-sorting.pdf",
+        "dsa-searching.pdf",
+        "dsa-sorting.pdf",
+        "dsa-graphs-scan.pdf",
+        "dsa-linear.docx"
+      ]
+    }
+  ],
+  "supported": {
+    "n": 4,
+    "unfiltered_recall_at_5": 0.75,
+    "top_cosine": {
+      "n": 4,
+      "min": 0.6064032546054093,
+      "max": 0.6295185818164831,
+      "mean": 0.6193674720818041,
+      "median": 0.620774025952662,
+      "values": [
+        0.6295185818164831,
+        0.6147229947008491,
+        0.6064032546054093,
+        0.6268250572044748
+      ]
+    },
+    "margin_top_minus_median": {
+      "n": 4,
+      "min": 0.043324108572968756,
+      "max": 0.08314569321535814,
+      "mean": 0.05938938152275283,
+      "median": 0.055543862151342216,
+      "values": [
+        0.05876712961660746,
+        0.043324108572968756,
+        0.08314569321535814,
+        0.05232059468607697
+      ]
+    },
+    "dense_gap_top1_top2": {
+      "n": 4,
+      "min": 0.001974460000000011,
+      "max": 0.012137500000000023,
+      "mean": 0.006105162500000011,
+      "median": 0.005154345000000005,
+      "values": [
+        0.0031912899999999578,
+        0.0071174000000000515,
+        0.001974460000000011,
+        0.012137500000000023
+      ]
+    },
+    "rerank_top_score": {
+      "n": 4,
+      "min": 1.3653215319209266e-05,
+      "max": 2.0357494577183388e-05,
+      "mean": 1.7096714373110444e-05,
+      "median": 1.718807379802456e-05,
+      "values": [
+        1.9406963474466465e-05,
+        2.0357494577183388e-05,
+        1.3653215319209266e-05,
+        1.4969184121582657e-05
+      ]
+    },
+    "bm25_top_score": {
+      "n": 4,
+      "min": 2.187144398746518,
+      "max": 4.141242700332833,
+      "mean": 3.030731574580557,
+      "median": 2.8972695996214393,
+      "values": [
+        4.141242700332833,
+        2.239359706231519,
+        2.187144398746518,
+        3.5551794930113596
+      ]
+    },
+    "returned_overlap": {
+      "n": 4,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "unsupported": {
+    "n": 5,
+    "top_cosine": {
+      "n": 5,
+      "min": 0.4401579832833497,
+      "max": 0.5984971063922405,
+      "mean": 0.5090818925668315,
+      "median": 0.5133016091543257,
+      "values": [
+        0.4401579832833497,
+        0.4774591132542959,
+        0.5159936507499452,
+        0.5984971063922405,
+        0.5133016091543257
+      ]
+    },
+    "margin_top_minus_median": {
+      "n": 5,
+      "min": -0.025950009660530127,
+      "max": 0.04691500453516295,
+      "mean": 0.007084774257355331,
+      "median": 0.0,
+      "values": [
+        -0.025950009660530127,
+        0.0,
+        0.031100705085491565,
+        0.04691500453516295,
+        -0.016641828673347736
+      ]
+    },
+    "dense_gap_top1_top2": {
+      "n": 5,
+      "min": 0.0003292599999999979,
+      "max": 0.021443250000000025,
+      "mean": 0.011641178000000007,
+      "median": 0.015825050000000007,
+      "values": [
+        0.0003292599999999979,
+        0.004208600000000007,
+        0.01639973,
+        0.015825050000000007,
+        0.021443250000000025
+      ]
+    },
+    "rerank_top_score": {
+      "n": 5,
+      "min": 1.0399231541668996e-05,
+      "max": 0.006864428054541349,
+      "mean": 0.0013815723357765819,
+      "median": 1.0985395419993438e-05,
+      "values": [
+        1.0985395419993438e-05,
+        1.090910973289283e-05,
+        1.1139887647004798e-05,
+        0.006864428054541349,
+        1.0399231541668996e-05
+      ]
+    },
+    "bm25_top_score": {
+      "n": 5,
+      "min": 0.0,
+      "max": 1.4209121246667067,
+      "mean": 0.28418242493334134,
+      "median": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4209121246667067
+      ]
+    },
+    "returned_overlap": {
+      "n": 5,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "overlap_regions": {
+    "top_cosine": {
+      "supported_min": 0.6064032546054093,
+      "unsupported_max": 0.5984971063922405
+    },
+    "margin": {
+      "supported_min": 0.043324108572968756,
+      "unsupported_max": 0.04691500453516295
+    },
+    "rerank": {
+      "supported_min": "1.3653215e-05",
+      "unsupported_max": "0.006864428"
+    }
+  }
+}

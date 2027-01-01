@@ -1,0 +1,1432 @@
+{
+  "query_count": 12,
+  "purpose": "Existing 12-query holdout. Unused for D9 cosine calibration.",
+  "threshold": {
+    "rule": "lexical overlap, else BGE cosine floor for natural-language queries",
+    "min_overlap": 1,
+    "semantic_cosine_min": 0.561,
+    "raw_scores_are_probabilities": false
+  },
+  "modes": {
+    "dense": {
+      "supported_recall_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.19999999999999998,
+      "mrr": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "latency_ms": {
+        "p50": 10.72,
+        "p95": 54.11
+      },
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 10.8,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-searching.pdf",
+              "page": 1,
+              "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid"
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            },
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 9.36,
+          "query_hit_overlap": 7,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 10.37,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 10.64,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            },
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "# SYLLABUS_DBMS_202_TOKEN"
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 9.37,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "# SYLLABUS_DBMS_202_TOKEN"
+            },
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            }
+          ]
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 8.22,
+          "query_hit_overlap": 6,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-memory.pdf",
+              "page": 1,
+              "text": "# MEMORY MANAGEMENT\n\nOS_MEM_TOKEN paging divides memory into fixed-size frames and pages.\n\nA page table maps virtual pages to physical frames.\n\nLRU replacement evicts the page unus"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CO4: Analyse deadlock conditions, prevention and recovery                 |\n\n| CO5: Explain paging, segmentation and page-replacement policies           |\n\n| SYLLABUS_OS_203_TOKE"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CS303 Operating Systems                                                   |\n\n|---------------------------------------------------------------------------|\n\n| Faculty-approved cou"
+            }
+          ]
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 10.3,
+          "query_hit_overlap": 4,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CS303 Operating Systems                                                   |\n\n|---------------------------------------------------------------------------|\n\n| Faculty-approved cou"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-scheduling.docx",
+              "page": null,
+              "text": "# CPU SCHEDULING\n\nCPU SCHEDULING\n\nOS_SCHED_TOKEN round robin gives each ready process a fixed time quantum.\n\nShortest job first minimises average waiting time when burst times are "
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CO4: Analyse deadlock conditions, prevention and recovery                 |\n\n| CO5: Explain paging, segmentation and page-replacement policies           |\n\n| SYLLABUS_OS_203_TOKE"
+            }
+          ]
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 36.84,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 58.46,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 50.54,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 13.42,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 13.28,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        }
+      ]
+    },
+    "bm25": {
+      "supported_recall_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.31190476190476196,
+      "mrr": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "latency_ms": {
+        "p50": 3.48,
+        "p95": 3.85
+      },
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 3.82,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-searching.pdf",
+              "page": 1,
+              "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 1,
+              "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 3.89,
+          "query_hit_overlap": 7,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.5,
+          "mrr": 1.0,
+          "latency_ms": 3.8,
+          "query_hit_overlap": 5,
+          "returned_count": 2,
+          "returned": [
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "latency_ms": 3.59,
+          "query_hit_overlap": 5,
+          "returned_count": 3,
+          "returned": [
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            },
+            {
+              "source": "dbms-er.pdf",
+              "page": 1,
+              "text": "# ENTITY RELATIONSHIP MODELLING\n\nDBMS_ER_TOKEN an entity set becomes a relation whose key is the identifier.\n\nA many-to-many relationship becomes a separate relation with both keys"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.5,
+          "mrr": 1.0,
+          "latency_ms": 3.73,
+          "query_hit_overlap": 5,
+          "returned_count": 2,
+          "returned": [
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            }
+          ]
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.25,
+          "mrr": 1.0,
+          "latency_ms": 2.82,
+          "query_hit_overlap": 6,
+          "returned_count": 4,
+          "returned": [
+            {
+              "source": "os-memory.pdf",
+              "page": 1,
+              "text": "# MEMORY MANAGEMENT\n\nOS_MEM_TOKEN paging divides memory into fixed-size frames and pages.\n\nA page table maps virtual pages to physical frames.\n\nLRU replacement evicts the page unus"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CO4: Analyse deadlock conditions, prevention and recovery                 |\n\n| CO5: Explain paging, segmentation and page-replacement policies           |\n\n| SYLLABUS_OS_203_TOKE"
+            },
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-processes.pdf",
+              "page": 1,
+              "text": "# PROCESSES AND THREADS\n\nOS_PROC_TOKEN a process control block stores pid, state, registers and memory maps. A context switch saves the running process state and restores another.\n"
+            }
+          ]
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 3.49,
+          "query_hit_overlap": 4,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CS303 Operating Systems                                                   |\n\n|---------------------------------------------------------------------------|\n\n| Faculty-approved cou"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-scheduling.docx",
+              "page": null,
+              "text": "# CPU SCHEDULING\n\nCPU SCHEDULING\n\nOS_SCHED_TOKEN round robin gives each ready process a fixed time quantum.\n\nShortest job first minimises average waiting time when burst times are "
+            },
+            {
+              "source": "os-processes.pdf",
+              "page": 1,
+              "text": "# PROCESSES AND THREADS\n\nOS_PROC_TOKEN a process control block stores pid, state, registers and memory maps. A context switch saves the running process state and restores another.\n"
+            }
+          ]
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 3.38,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 3.31,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 3.47,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 3.13,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 2.76,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        }
+      ]
+    },
+    "hybrid": {
+      "supported_recall_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.19999999999999998,
+      "mrr": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "latency_ms": {
+        "p50": 19.91,
+        "p95": 97.02
+      },
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 18.39,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-searching.pdf",
+              "page": 1,
+              "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid"
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 1,
+              "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 19.78,
+          "query_hit_overlap": 7,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-searching.pdf",
+              "page": 2,
+              "text": "DSA_SEARCH_P2 a monotonic predicate lets binary search find the first failed build. The predicate never flips from true back to false.\n\nEmpty input and all-pass or all-fail boundar"
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 16.06,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 18.48,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-er.pdf",
+              "page": 1,
+              "text": "# ENTITY RELATIONSHIP MODELLING\n\nDBMS_ER_TOKEN an entity set becomes a relation whose key is the identifier.\n\nA many-to-many relationship becomes a separate relation with both keys"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            },
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 20.03,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "# SYLLABUS_DBMS_202_TOKEN"
+            },
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            }
+          ]
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 19.71,
+          "query_hit_overlap": 6,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-memory.pdf",
+              "page": 1,
+              "text": "# MEMORY MANAGEMENT\n\nOS_MEM_TOKEN paging divides memory into fixed-size frames and pages.\n\nA page table maps virtual pages to physical frames.\n\nLRU replacement evicts the page unus"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CO4: Analyse deadlock conditions, prevention and recovery                 |\n\n| CO5: Explain paging, segmentation and page-replacement policies           |\n\n| SYLLABUS_OS_203_TOKE"
+            },
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-processes.pdf",
+              "page": 1,
+              "text": "# PROCESSES AND THREADS\n\nOS_PROC_TOKEN a process control block stores pid, state, registers and memory maps. A context switch saves the running process state and restores another.\n"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            }
+          ]
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 19.6,
+          "query_hit_overlap": 4,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CS303 Operating Systems                                                   |\n\n|---------------------------------------------------------------------------|\n\n| Faculty-approved cou"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-scheduling.docx",
+              "page": null,
+              "text": "# CPU SCHEDULING\n\nCPU SCHEDULING\n\nOS_SCHED_TOKEN round robin gives each ready process a fixed time quantum.\n\nShortest job first minimises average waiting time when burst times are "
+            },
+            {
+              "source": "os-processes.pdf",
+              "page": 1,
+              "text": "# PROCESSES AND THREADS\n\nOS_PROC_TOKEN a process control block stores pid, state, registers and memory maps. A context switch saves the running process state and restores another.\n"
+            }
+          ]
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 65.77,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 106.56,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 89.22,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 31.46,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 24.77,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        }
+      ]
+    },
+    "rerank": {
+      "supported_recall_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.19999999999999998,
+      "mrr": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "latency_ms": {
+        "p50": 24.49,
+        "p95": 80.64
+      },
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 36.07,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-searching.pdf",
+              "page": 1,
+              "text": "# UNIT 2 SEARCHING\n\nDSA_SEARCH_P1 binary search applies only to a sorted array. Maintain low and high indexes and inspect the middle element. If the target is smaller than nums[mid"
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 1,
+              "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+            },
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 2,
+              "text": "# DSA_SORT_P2 insertion sort is stable and efficient o\n\nAsymptotic analysis ignores constant factors and lower-order terms.\n\nThe continuation of merge-sort notes belongs with this "
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 28.52,
+          "query_hit_overlap": 7,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            },
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 1,
+              "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+            }
+          ]
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 23.34,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dsa-hashing.pdf",
+              "page": 1,
+              "text": "# HASH TABLES AND TREES\n\nDSA_HASH_TOKEN a hash table stores student records in buckets.\n\nCollisions can be handled by chaining or open addressing.\n\nA binary search tree keeps left "
+            },
+            {
+              "source": "dsa-101-syllabus.pdf",
+              "page": 1,
+              "text": "CS301 Data Structures and Algorithms Faculty-approved course outcomes CO1: Analyse asymptotic complexity of iterative and recursive algorithms CO2: Apply searching and sorting algo"
+            },
+            {
+              "source": "dsa-linear.docx",
+              "page": null,
+              "text": "# LINEAR STRUCTURES\n\nLINEAR STRUCTURES\n\nDSA_LINEAR_TOKEN a singly linked list stores nodes with next pointers.\n\nReversing the list rewires each next pointer and needs a previous po"
+            },
+            {
+              "source": "dsa-sorting.pdf",
+              "page": 1,
+              "text": "# SORTING AND COMPLEXITY\n\nDSA_SORT_P1 merge sort divides the array, sorts each half and merges. Merge sort is stable and uses Theta(n log n) comparisons."
+            },
+            {
+              "source": "dsa-graphs-scan.pdf",
+              "page": 1,
+              "text": "# GRAPH TRAVERSAL\n\nDSA_GRAPH_TOKEN breadth-first search visits\n\nneighbours level by level.\n\nDepth-first search explores one path before backtracking.\n\nAn adjacency list stores the "
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 25.63,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-normalize.pdf",
+              "page": 1,
+              "text": "# NORMALISATION\n\nDBMS_NORM_TOKEN a relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key.\n\nBoyce-Codd normal form requires ev"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-er.pdf",
+              "page": 1,
+              "text": "# ENTITY RELATIONSHIP MODELLING\n\nDBMS_ER_TOKEN an entity set becomes a relation whose key is the identifier.\n\nA many-to-many relationship becomes a separate relation with both keys"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            }
+          ]
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 22.22,
+          "query_hit_overlap": 5,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "dbms-indexing.pdf",
+              "page": 1,
+              "text": "# INDEXING AND PLANS\n\nDBMS_INDEX_TOKEN a B+ tree index keeps keys in leaves and supports range scans.\n\nA hash index is efficient for equality predicates.\n\nThe query planner chooses"
+            },
+            {
+              "source": "dbms-sql.docx",
+              "page": null,
+              "text": "# SQL RETRIEVAL\n\nSQL RETRIEVAL\n\nDBMS_SQL_TOKEN SELECT projects columns and WHERE filters rows.\n\nINNER JOIN combines matching rows from two relations.\n\nGROUP BY with HAVING filters "
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "| CS302 Database Management Systems                                            |\n|------------------------------------------------------------------------------|\n| Faculty-approved"
+            },
+            {
+              "source": "dbms-transactions-scan.pdf",
+              "page": 1,
+              "text": "# TRANSACTIONS\n\nDBMS_TXN_TOKEN ACID means atomicity, consistency, isolation and durability.\n\nTwo-phase locking has a growing phase and a shrinking phase.\n\nA deadlock among transact"
+            },
+            {
+              "source": "dbms-202-syllabus.pdf",
+              "page": 1,
+              "text": "# SYLLABUS_DBMS_202_TOKEN"
+            }
+          ]
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 19.8,
+          "query_hit_overlap": 6,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-memory.pdf",
+              "page": 1,
+              "text": "# MEMORY MANAGEMENT\n\nOS_MEM_TOKEN paging divides memory into fixed-size frames and pages.\n\nA page table maps virtual pages to physical frames.\n\nLRU replacement evicts the page unus"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CO4: Analyse deadlock conditions, prevention and recovery                 |\n\n| CO5: Explain paging, segmentation and page-replacement policies           |\n\n| SYLLABUS_OS_203_TOKE"
+            },
+            {
+              "source": "os-scheduling.docx",
+              "page": null,
+              "text": "# CPU SCHEDULING\n\nCPU SCHEDULING\n\nOS_SCHED_TOKEN round robin gives each ready process a fixed time quantum.\n\nShortest job first minimises average waiting time when burst times are "
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            }
+          ]
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "latency_ms": 19.55,
+          "query_hit_overlap": 4,
+          "returned_count": 5,
+          "returned": [
+            {
+              "source": "os-sync.pdf",
+              "page": 1,
+              "text": "# SYNCHRONISATION\n\nOS_SYNC_TOKEN a semaphore wait decrements the counter and may block.\n\nA mutex enforces mutual exclusion for a critical section.\n\nThe producer-consumer problem us"
+            },
+            {
+              "source": "os-203-syllabus.pdf",
+              "page": 1,
+              "text": "| CS303 Operating Systems                                                   |\n\n|---------------------------------------------------------------------------|\n\n| Faculty-approved cou"
+            },
+            {
+              "source": "os-deadlock-scan.pdf",
+              "page": 1,
+              "text": "# DEADLOCK\n\nOS_DEAD_TOKEN deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Banker's algorithm avoids deadlock by staying in a safe state. Recover"
+            },
+            {
+              "source": "os-scheduling.docx",
+              "page": null,
+              "text": "# CPU SCHEDULING\n\nCPU SCHEDULING\n\nOS_SCHED_TOKEN round robin gives each ready process a fixed time quantum.\n\nShortest job first minimises average waiting time when burst times are "
+            },
+            {
+              "source": "os-processes.pdf",
+              "page": 1,
+              "text": "# PROCESSES AND THREADS\n\nOS_PROC_TOKEN a process control block stores pid, state, registers and memory maps. A context switch saves the running process state and restores another.\n"
+            }
+          ]
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 75.38,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 87.06,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 60.51,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 17.95,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "precision_at_k": null,
+          "mrr": null,
+          "latency_ms": 18.0,
+          "query_hit_overlap": 0,
+          "returned_count": 0,
+          "returned": []
+        }
+      ]
+    }
+  },
+  "calibration_source": "development_relevance_queries(); holdout was not used to choose SEMANTIC_COSINE_MIN"
+}

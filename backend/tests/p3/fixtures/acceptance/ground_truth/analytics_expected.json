@@ -1,0 +1,134 @@
+{
+  "labelled_synthetic": true,
+  "indicative": true,
+  "student_count": 30,
+  "co_attainment": [
+    {
+      "outcome_id": "CO1",
+      "artifact_attainment": null,
+      "competency_attainment": null,
+      "artifact_denominator": 0,
+      "competency_denominator": 0,
+      "missing_artifact_count": 30,
+      "missing_competency_count": 30,
+      "band": "unavailable"
+    },
+    {
+      "outcome_id": "CO2",
+      "artifact_attainment": 0.68125,
+      "competency_attainment": 0.65625,
+      "artifact_denominator": 25,
+      "competency_denominator": 25,
+      "missing_artifact_count": 5,
+      "missing_competency_count": 5,
+      "band": "meets"
+    },
+    {
+      "outcome_id": "CO3",
+      "artifact_attainment": 0.7,
+      "competency_attainment": 0.75,
+      "artifact_denominator": 25,
+      "competency_denominator": 15,
+      "missing_artifact_count": 5,
+      "missing_competency_count": 15,
+      "band": "strong"
+    },
+    {
+      "outcome_id": "CO4",
+      "artifact_attainment": 0.6625,
+      "competency_attainment": 0.6375,
+      "artifact_denominator": 25,
+      "competency_denominator": 25,
+      "missing_artifact_count": 5,
+      "missing_competency_count": 5,
+      "band": "meets"
+    },
+    {
+      "outcome_id": "CO5",
+      "artifact_attainment": 0.6,
+      "competency_attainment": 0.575,
+      "artifact_denominator": 25,
+      "competency_denominator": 25,
+      "missing_artifact_count": 5,
+      "missing_competency_count": 5,
+      "band": "weak"
+    }
+  ],
+  "po": {
+    "PO1_artifact": {
+      "outcome_id": "PO1",
+      "attainment": 0.68125,
+      "available_cos": [
+        "CO2"
+      ],
+      "missing_cos": [
+        "CO1"
+      ],
+      "coverage_status": "partial",
+      "mapped_weight_coverage": 0.75
+    },
+    "PO1_competency": {
+      "outcome_id": "PO1",
+      "attainment": 0.65625,
+      "available_cos": [
+        "CO2"
+      ],
+      "missing_cos": [
+        "CO1"
+      ],
+      "coverage_status": "partial",
+      "mapped_weight_coverage": 0.75
+    },
+    "PO2_artifact": {
+      "outcome_id": "PO2",
+      "attainment": 0.6812499999999999,
+      "available_cos": [
+        "CO3",
+        "CO4"
+      ],
+      "missing_cos": [],
+      "coverage_status": "complete",
+      "mapped_weight_coverage": 1.0
+    },
+    "PO2_competency": {
+      "outcome_id": "PO2",
+      "attainment": 0.69375,
+      "available_cos": [
+        "CO3",
+        "CO4"
+      ],
+      "missing_cos": [],
+      "coverage_status": "complete",
+      "mapped_weight_coverage": 1.0
+    }
+  },
+  "pso": {
+    "PSO1_artifact": {
+      "outcome_id": "PSO1",
+      "attainment": 0.6270833333333333,
+      "available_cos": [
+        "CO5",
+        "CO2"
+      ],
+      "missing_cos": [],
+      "coverage_status": "complete",
+      "mapped_weight_coverage": 1.0
+    },
+    "PSO1_competency": {
+      "outcome_id": "PSO1",
+      "attainment": 0.6020833333333333,
+      "available_cos": [
+        "CO5",
+        "CO2"
+      ],
+      "missing_cos": [],
+      "coverage_status": "complete",
+      "mapped_weight_coverage": 1.0
+    }
+  },
+  "notes": [
+    "CO1 has no mapped assessment evidence and must remain unavailable.",
+    "Missing competency on mixed-band linked-list rows is excluded, not zeroed.",
+    "Artifact marks and demonstrated competency are reported separately."
+  ]
+}

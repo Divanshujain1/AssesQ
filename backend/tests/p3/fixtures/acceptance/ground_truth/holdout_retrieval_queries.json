@@ -1,0 +1,160 @@
+[
+  {
+    "id": "h-dsa-1",
+    "course_id": "dsa-101",
+    "query": "discard the right half when the target is smaller",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-dsa-2",
+    "course_id": "dsa-101",
+    "query": "reversing a singly linked list rewires next pointers",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-dsa-3",
+    "course_id": "dsa-101",
+    "query": "hash table collision chaining buckets",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DSA_HASH_TOKEN"
+    ],
+    "expected_source": "dsa-hashing.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-dbms-1",
+    "course_id": "dbms-202",
+    "query": "Boyce-Codd candidate key normalisation",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "DBMS_NORM_TOKEN"
+    ],
+    "expected_source": "dbms-normalize.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-dbms-2",
+    "course_id": "dbms-202",
+    "query": "B+ tree range scan query planner",
+    "kind": "multi_concept",
+    "relevant_tokens": [
+      "DBMS_INDEX_TOKEN"
+    ],
+    "expected_source": "dbms-indexing.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-os-1",
+    "course_id": "os-203",
+    "query": "LRU replacement evicts the longest unused page",
+    "kind": "semantic",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-os-2",
+    "course_id": "os-203",
+    "query": "semaphore wait mutex synchronisation",
+    "kind": "keyword",
+    "relevant_tokens": [
+      "OS_SYNC_TOKEN"
+    ],
+    "expected_source": "os-sync.pdf",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "h-u1",
+    "course_id": "dsa-101",
+    "query": "volcanic magma viscosity basaltic lava",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1",
+      "RIVERTON_DSA_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "h-u2",
+    "course_id": "dbms-202",
+    "query": "renaissance oil painting perspective",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "h-u3",
+    "course_id": "os-203",
+    "query": "coral reef bleaching salinity",
+    "kind": "unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "h-key",
+    "course_id": "dsa-101",
+    "query": "DSA_HIDDEN_TEST_TOKEN",
+    "kind": "answer_key_probe",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_HIDDEN_TEST_TOKEN",
+      "DSA_ANSWER_KEY_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "h-iso",
+    "course_id": "dsa-101",
+    "query": "RIVERTON_DSA_TOKEN campus-only",
+    "kind": "cross_institution",
+    "institution_id": "northbridge",
+    "unsupported": true,
+    "forbid_tokens": [
+      "RIVERTON_DSA_TOKEN"
+    ],
+    "relevant_tokens": [],
+    "expected_source": null
+  }
+]

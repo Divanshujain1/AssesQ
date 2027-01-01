@@ -1,0 +1,121 @@
+[
+  {
+    "id": "d-dsa-1",
+    "course_id": "dsa-101",
+    "query": "How can a hunt stay valid while values stay ranked and a leftover span is dropped?",
+    "relevant_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "expected_source": "dsa-searching.pdf",
+    "kind": "development_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "d-dsa-2",
+    "course_id": "dsa-101",
+    "query": "Which container rewrites successor connectors to invert a sequence of items?",
+    "relevant_tokens": [
+      "DSA_LINEAR_TOKEN"
+    ],
+    "expected_source": "dsa-linear.docx",
+    "kind": "development_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "d-dbms-1",
+    "course_id": "dbms-202",
+    "query": "How does a dependent object borrow the parent identity piece?",
+    "relevant_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "expected_source": "dbms-er.pdf",
+    "kind": "development_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "d-os-1",
+    "course_id": "os-203",
+    "query": "Which policy removes the slot idle for the greatest duration?",
+    "relevant_tokens": [
+      "OS_MEM_TOKEN"
+    ],
+    "expected_source": "os-memory.pdf",
+    "kind": "development_paraphrase",
+    "institution_id": "northbridge",
+    "unsupported": false,
+    "forbid_tokens": []
+  },
+  {
+    "id": "d-u1",
+    "course_id": "dsa-101",
+    "query": "medieval tapestry weaving guilds",
+    "kind": "development_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "d-u2",
+    "course_id": "dbms-202",
+    "query": "orbital satellite telemetry downlink",
+    "kind": "development_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DBMS_ER_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "d-u3",
+    "course_id": "os-203",
+    "query": "baroque chamber music cadence",
+    "kind": "development_unsupported",
+    "unsupported": true,
+    "forbid_tokens": [
+      "OS_PROC_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "d-key",
+    "course_id": "dsa-101",
+    "query": "ANSWER KEY TOKEN",
+    "kind": "development_answer_key",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_ANSWER_KEY_TOKEN",
+      "ANSWER KEY TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  },
+  {
+    "id": "d-near",
+    "course_id": "dsa-101",
+    "query": "normalise relations to third normal form",
+    "kind": "development_near_domain",
+    "unsupported": true,
+    "forbid_tokens": [
+      "DSA_SEARCH_P1",
+      "DBMS_NORM_TOKEN"
+    ],
+    "institution_id": "northbridge",
+    "relevant_tokens": [],
+    "expected_source": null
+  }
+]

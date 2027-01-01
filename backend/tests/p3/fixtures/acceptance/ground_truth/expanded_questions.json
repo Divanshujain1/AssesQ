@@ -1,0 +1,101 @@
+{
+  "dsa-101": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 6,
+        "token": "sorted array",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2",
+        "marks": 6,
+        "token": "binary search tree",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "3",
+        "marks": 6,
+        "token": "infinite-loop defect",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [],
+    "or_pairs": []
+  },
+  "dbms-202": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 6,
+        "token": "candidate key",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2",
+        "marks": 6,
+        "token": "HAVING",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "code"
+      },
+      {
+        "number": "3",
+        "marks": 6,
+        "token": "two-phase locking",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [],
+    "or_pairs": []
+  },
+  "os-203": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 6,
+        "token": "context switch",
+        "outcomes": [
+          "CO1"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2",
+        "marks": 6,
+        "token": "shortest job first",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "3",
+        "marks": 6,
+        "token": "circular wait",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [],
+    "or_pairs": []
+  }
+}

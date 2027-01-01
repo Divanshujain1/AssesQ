@@ -1,0 +1,37 @@
+{
+  "purpose": "D9 semantic retrieval investigation and targeted remediation. Prior benchmarks remain in phase8a/, phase8b/, final_verification/, and d9_investigation/pre_remediation_live/.",
+  "failure_stage": "final relevance filter",
+  "unfiltered_paraphrase_recall_at_5": {
+    "dense": 0.9,
+    "bm25": 0.8,
+    "hybrid": 0.95,
+    "rerank": 0.9
+  },
+  "filtered_paraphrase_recall_at_5_before_fix": 0.0,
+  "development_calibration": {
+    "query_count": 9,
+    "supported_paraphrases": 4,
+    "unsupported": 5,
+    "supported_top_cosine_min": 0.6064032546054093,
+    "natural_language_unsupported_top_cosine_max": 0.5159936507499452,
+    "answer_key_token_top_cosine": 0.5984971063922405,
+    "semantic_cosine_min": 0.561,
+    "raw_scores_are_probabilities": false,
+    "margin_and_flashrank_overlapped_on_development": true
+  },
+  "post_fix": {
+    "tests_passed": 123,
+    "acceptance_duration_s": 32.49,
+    "original_50_rerank_recall_at_5": 0.9777777777777777,
+    "corrected_rerank_recall_at_5": 1.0,
+    "corrected_bm25_recall_at_5": 1.0,
+    "paraphrase_rerank_recall_at_5": 0.85,
+    "paraphrase_rerank_false_abstentions": 1,
+    "existing_holdout_rerank_supported_recall": 1.0,
+    "existing_holdout_rerank_unsupported_detection": 1.0,
+    "independent_holdout_rerank_supported_recall": 0.8,
+    "independent_holdout_rerank_unsupported_detection": 0.8571428571428571,
+    "bm25_index_probe_hit_count": 1
+  },
+  "reliability": "Evidence sufficiency is not reliable. Independent holdout contained a supported paraphrase below the development cosine floor and a near-domain unsupported query above it."
+}
