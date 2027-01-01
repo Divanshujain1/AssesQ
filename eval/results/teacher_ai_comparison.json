@@ -15,8 +15,8 @@
     "total_input_tokens": 13501,
     "total_output_tokens": 3575,
     "total_cost_usd": 0.0,
-    "median_latency_ms": 49.56,
-    "p95_latency_ms": 185.37
+    "median_latency_ms": 74.25,
+    "p95_latency_ms": 189.65
   },
   "details": [
     {

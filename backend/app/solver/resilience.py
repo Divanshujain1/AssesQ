@@ -111,3 +111,32 @@ def compute_resilience(runs: Iterable[SolverRunRecord]) -> ResilienceMetrics:
         failed_count=failed_count,
         disclaimer=RESILIENCE_DISCLAIMER,
     )
+
+
+def compute_batch_summary(items: Iterable[ResilienceMetrics]) -> dict[str, object]:
+    """Aggregate resilience across a full question set (for dashboards & evals)."""
+    all_items = list(items)
+    rs = [m.resilience_score for m in all_items if m.resilience_score is not None]
+    if not rs:
+        return {
+            "question_count": len(all_items),
+            "scored_count": 0,
+            "mean_resilience": None,
+            "median_resilience": None,
+            "min_resilience": None,
+            "max_resilience": None,
+            "high_vulnerability_count": 0,
+            "total_failed_runs": sum(m.failed_count for m in all_items),
+            "disclaimer": RESILIENCE_DISCLAIMER,
+        }
+    return {
+        "question_count": len(all_items),
+        "scored_count": len(rs),
+        "mean_resilience": round(statistics.fmean(rs), 2),
+        "median_resilience": round(statistics.median(rs), 2),
+        "min_resilience": round(min(rs), 2),
+        "max_resilience": round(max(rs), 2),
+        "high_vulnerability_count": sum(1 for m in all_items if m.vulnerability_band == "high"),
+        "total_failed_runs": sum(m.failed_count for m in all_items),
+        "disclaimer": RESILIENCE_DISCLAIMER,
+    }

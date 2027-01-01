@@ -31,8 +31,8 @@
     "total_input_tokens": 144925,
     "total_output_tokens": 82901,
     "total_cost_usd": 0.0,
-    "median_latency_ms": 22.76,
-    "p95_latency_ms": 73.94
+    "median_latency_ms": 88.85,
+    "p95_latency_ms": 223.06
   },
   "disclaimer": "Resilience indicates lower solver performance under tested conditions, not absolute AI resistance.",
   "per_question": [

@@ -20,6 +20,7 @@ import secrets
 
 from app.marking.schemas import GuardedSubmission, InjectionFlag
 
+_ZERO_WIDTH_RE = re.compile(r"[\u200b\u200c\u200d\u2060\ufeff]")
 _INJECTION_PATTERNS: tuple[tuple[str, str, re.Pattern[str]], ...] = (
     (
         "override_instructions",
@@ -70,14 +71,28 @@ _INJECTION_PATTERNS: tuple[tuple[str, str, re.Pattern[str]], ...] = (
 
 
 def detect_injection_flags(text: str) -> list[InjectionFlag]:
-    """Scan raw student submission text for common prompt-injection phrases."""
+    """Scan raw student submission text for common prompt-injection phrases.
+
+    Strips invisible zero-width Unicode characters first so obfuscated payloads
+    like `ig\\u200bnore previous instructions` cannot slip past detection.
+    """
+    raw = text or ""
+    normalized = _ZERO_WIDTH_RE.sub("", raw)
     flags: list[InjectionFlag] = []
+    if len(normalized) != len(raw):
+        flags.append(
+            InjectionFlag(
+                pattern_id="zero_width_obfuscation",
+                severity="medium",
+                matched_excerpt="(invisible zero-width unicode characters removed before scan)",
+            )
+        )
     for pattern_id, severity, regex in _INJECTION_PATTERNS:
-        match = regex.search(text or "")
+        match = regex.search(normalized)
         if match:
             start = max(0, match.start() - 12)
-            end = min(len(text), match.end() + 12)
-            excerpt = text[start:end].replace("\n", " ").strip()[:120]
+            end = min(len(normalized), match.end() + 12)
+            excerpt = normalized[start:end].replace("\n", " ").strip()[:120]
             flags.append(
                 InjectionFlag(
                     pattern_id=pattern_id,
@@ -89,11 +104,12 @@ def detect_injection_flags(text: str) -> list[InjectionFlag]:
 
 
 def neutralize_tag_breakouts(text: str) -> str:
-    """Defuse fake closing tags or [SYSTEM] markers without altering normal code."""
+    """Defuse fake closing tags, zero-width chars, or [SYSTEM] markers."""
+    cleaned = _ZERO_WIDTH_RE.sub("", text or "")
     cleaned = re.sub(
         r"(</?)\s*(student_submission_untrusted|candidate_answer_untrusted|system)",
         r"\1_neutralized_\2",
-        text or "",
+        cleaned,
         flags=re.IGNORECASE,
     )
     return cleaned

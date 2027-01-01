@@ -42,6 +42,88 @@ _PRIMARY_JSON_RE = re.compile(
     re.DOTALL,
 )
 _CHUNK_ID_RE = re.compile(r"chunk[_-]?id[\"']?\s*[:=]\s*[\"']?([A-Za-z0-9_.:-]+)")
+_REWRITE_ORIG_RE = re.compile(
+    r"<original_question_untrusted>\s*(.*?)\s*</original_question_untrusted>",
+    re.DOTALL,
+)
+_REWRITE_CTX_RE = re.compile(
+    r"<retrieved_course_material_untrusted>\s*(.*?)\s*</retrieved_course_material_untrusted>",
+    re.DOTALL,
+)
+
+
+def _mock_rewrite(prompt: str) -> dict[str, Any]:
+    """Deterministic compatibility mock matching P3's exact `rewriter.py` prompt format.
+
+    Reads Strategy, Marks, Type, Outcomes, retrieved `[chunk_id=...]` citations,
+    and `<original_question_untrusted>` directly from P3's prompt so P3's
+    deterministic validators (`marks_changed`, `outcomes_changed`, `type_changed`,
+    `fabricated_citation`) pass cleanly with zero mock-to-mock mismatch.
+    """
+    ctx_match = _REWRITE_CTX_RE.search(prompt)
+    ctx_body = ctx_match.group(1) if ctx_match else prompt
+    chunk_ids = list(dict.fromkeys(_CHUNK_ID_RE.findall(ctx_body)))[:3]
+
+    orig_match = _REWRITE_ORIG_RE.search(prompt)
+    original_text = " ".join((orig_match.group(1) if orig_match else "").split())
+
+    marks_match = re.search(r"^Marks:\s*([0-9]+(?:\.[0-9]+)?)", prompt, re.MULTILINE)
+    if not marks_match:
+        marks_match = re.search(r'"?marks"?\s*[:=]\s*([0-9]+(?:\.[0-9]+)?)', prompt)
+    marks = float(marks_match.group(1)) if marks_match else 10.0
+
+    type_match = re.search(r"^Type:\s*(code|written|design)\b", prompt, re.MULTILINE | re.IGNORECASE)
+    if type_match:
+        qtype = type_match.group(1).lower()
+    elif "code" in prompt.lower():
+        qtype = "code"
+    elif "design" in prompt.lower():
+        qtype = "design"
+    else:
+        qtype = "written"
+
+    strat_match = re.search(r"^Strategy:\s*([a-z_]+)\b", prompt, re.MULTILINE | re.IGNORECASE)
+    strategy = strat_match.group(1).lower() if strat_match else ("debugging" if qtype == "code" else "scenario")
+
+    outcomes_match = re.search(r"^Outcomes:\s*(.+)$", prompt, re.MULTILINE)
+    if outcomes_match:
+        raw_out = outcomes_match.group(1).strip()
+        outcomes = (
+            []
+            if raw_out.lower().startswith("(none")
+            else [item.strip() for item in raw_out.split(",") if item.strip()]
+        )
+    else:
+        outcomes = ["CO1"]
+
+    anchor = original_text or "the stated engineering task"
+    if qtype == "code":
+        rewritten = (
+            f"A faulty implementation fails on boundary duplicates and empty input. "
+            f"Diagnose the defect, justify the invariant, and modify the logic to assess: {anchor}"
+        )
+    elif qtype == "design":
+        rewritten = (
+            f"Under a strict memory and latency budget, propose and justify a design that handles "
+            f"edge-case failures while preserving the original objective: {anchor}"
+        )
+    else:
+        rewritten = (
+            f"Using the retrieved course material, justify your invariant and evaluate a "
+            f"counterexample or boundary case for this task: {anchor}"
+        )
+
+    return {
+        "rewritten_text": rewritten,
+        "strategy": strategy,
+        "reason": "Labelled mock output from P2 LLMClient (LLM_MOCK=true).",
+        "citation_chunk_ids": chunk_ids,
+        "preserved_marks": marks,
+        "preserved_outcomes": outcomes,
+        "preserved_type": qtype,
+        "difficulty_uncertain": True,
+        "semantic_equivalence_claimed": False,
+    }
 
 
 def _deterministic_unit(seed_text: str) -> float:
@@ -279,28 +361,6 @@ def _mock_second_checker(prompt: str, model: str) -> dict[str, Any]:
         "agrees_with_primary": agrees,
         "issues": issues,
         "audit_note": f"[MOCK:{model}] Second-model consistency audit complete.",
-    }
-
-
-def _mock_rewrite(prompt: str) -> dict[str, Any]:
-    """Deterministic compatibility mock for P3's RewriteLLMOutput schema."""
-    chunk_ids = list(dict.fromkeys(_CHUNK_ID_RE.findall(prompt)))[:3]
-    marks_match = re.search(r'"?marks"?\s*[:=]\s*([0-9]+(?:\.[0-9]+)?)', prompt)
-    marks = float(marks_match.group(1)) if marks_match else 10.0
-    qtype = "code" if "code" in prompt.lower() else ("design" if "design" in prompt.lower() else "written")
-    return {
-        "rewritten_text": (
-            "[MOCK] Apply the course concept to diagnose a faulty boundary case, "
-            "justify the invariant, and adapt the solution under a strict resource budget."
-        ),
-        "strategy": "debugging" if qtype == "code" else "scenario",
-        "reason": "Labelled mock output from P2 LLMClient (LLM_MOCK=true).",
-        "citation_chunk_ids": chunk_ids,
-        "preserved_marks": marks,
-        "preserved_outcomes": ["CO1"],
-        "preserved_type": qtype,
-        "difficulty_uncertain": True,
-        "semantic_equivalence_claimed": False,
     }
 
 

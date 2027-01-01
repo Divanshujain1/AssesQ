@@ -101,6 +101,25 @@ class LLMClient:
             )
         return family, adapter, False
 
+    def health_summary(self) -> dict[str, Any]:
+        """Return safe operational status (booleans only — NEVER returns API keys)."""
+        return {
+            "mock_mode": self.config.mock_mode,
+            "solver_models": list(self.config.solver_models),
+            "solver_families": sorted({infer_provider_family(m) for m in self.config.solver_models}),
+            "grader_model": self.config.grader_model,
+            "marker_model": self.config.marker_model,
+            "checker_model": self.config.checker_model,
+            "configured_keys": {
+                "gemini": bool(self.config.gemini_api_key),
+                "openai": bool(self.config.openai_api_key),
+                "anthropic": bool(self.config.anthropic_api_key),
+            },
+            "cache_enabled": self.cache.enabled,
+            "max_budget_usd": self.config.max_budget_usd,
+            "telemetry": self.telemetry.summary(),
+        }
+
     def complete(
         self,
         model: str,
