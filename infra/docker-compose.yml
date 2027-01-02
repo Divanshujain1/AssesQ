@@ -1,2 +1,15 @@
-# Owner: P1 - Local stack (redis, backend, worker, optional qdrant/frontend)
+# Owner: P1 - Local stack (Redis, backend, and optional services)
+services:
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  backend:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.backend
+    environment:
+      LLM_MOCK: "true"
+      REDIS_URL: redis://redis:6379/0
+    ports: ["8000:8000"]
+    depends_on: [redis]
 

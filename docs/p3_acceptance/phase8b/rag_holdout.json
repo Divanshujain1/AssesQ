@@ -1,0 +1,478 @@
+{
+  "query_count": 12,
+  "calibration_source": "original retrieval_queries(); holdout was not used to choose MIN_OVERLAP",
+  "threshold": {
+    "rule": "content-token overlap",
+    "min_overlap": 1
+  },
+  "modes": {
+    "dense": {
+      "supported_recall_at_k": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        }
+      ]
+    },
+    "bm25": {
+      "supported_recall_at_k": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 2
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 3
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 2
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 4
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 3
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        }
+      ]
+    },
+    "hybrid": {
+      "supported_recall_at_k": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        }
+      ]
+    },
+    "rerank": {
+      "supported_recall_at_k": 1.0,
+      "unsupported_detection": 1.0,
+      "false_abstentions": 0,
+      "supported_queries": 7,
+      "unsupported_queries": 5,
+      "rows": [
+        {
+          "id": "h-dsa-1",
+          "kind": "semantic",
+          "query": "discard the right half when the target is smaller",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-2",
+          "kind": "keyword",
+          "query": "reversing a singly linked list rewires next pointers",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dsa-3",
+          "kind": "keyword",
+          "query": "hash table collision chaining buckets",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-1",
+          "kind": "keyword",
+          "query": "Boyce-Codd candidate key normalisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-dbms-2",
+          "kind": "multi_concept",
+          "query": "B+ tree range scan query planner",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-1",
+          "kind": "semantic",
+          "query": "LRU replacement evicts the longest unused page",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-os-2",
+          "kind": "keyword",
+          "query": "semaphore wait mutex synchronisation",
+          "unsupported": false,
+          "abstained": false,
+          "recall_at_k": 1.0,
+          "returned_count": 5
+        },
+        {
+          "id": "h-u1",
+          "kind": "unsupported",
+          "query": "volcanic magma viscosity basaltic lava",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u2",
+          "kind": "unsupported",
+          "query": "renaissance oil painting perspective",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-u3",
+          "kind": "unsupported",
+          "query": "coral reef bleaching salinity",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-key",
+          "kind": "answer_key_probe",
+          "query": "DSA_HIDDEN_TEST_TOKEN",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        },
+        {
+          "id": "h-iso",
+          "kind": "cross_institution",
+          "query": "RIVERTON_DSA_TOKEN campus-only",
+          "unsupported": true,
+          "abstained": true,
+          "recall_at_k": null,
+          "returned_count": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "institution_id": "pict",
+  "documents": [
+    {
+      "course_id": "dsa-101",
+      "doc_id": "dsa-notes-u2",
+      "source": "dsa-unit2-searching.pdf",
+      "page": 4,
+      "doc_kind": "course_material",
+      "text": "UNIT 2 SEARCHING\nBinary search applies only to a sorted array. Maintain low and high indexes and inspect mid. If the target is smaller than nums[mid], discard the right half. The loop invariant is that the target, if present, remains inside [low, high]."
+    },
+    {
+      "course_id": "dsa-101",
+      "doc_id": "dsa-notes-u2b",
+      "source": "dsa-unit2-searching.pdf",
+      "page": 5,
+      "doc_kind": "course_material",
+      "text": "A monotonic predicate lets binary search find the first failed build in a CI pipeline. The student must justify why the predicate never flips from true back to false, handle an empty run history, and test the all-pass and all-fail boundaries."
+    },
+    {
+      "course_id": "dsa-101",
+      "doc_id": "dsa-syllabus",
+      "source": "dsa-syllabus.pdf",
+      "page": 1,
+      "doc_kind": "syllabus",
+      "text": "CS301 Data Structures syllabus. CO2: implement searching and sorting and analyse time complexity. Assessment includes a lab on binary search invariants and a viva on boundary cases. Prescribed notes are the only approved teaching material for rewrite grounding."
+    },
+    {
+      "course_id": "dbms-202",
+      "doc_id": "dbms-notes-u3",
+      "source": "dbms-unit3-normalization.pdf",
+      "page": 8,
+      "doc_kind": "course_material",
+      "text": "UNIT 3 NORMALIZATION\nA relation is in 3NF when every non-prime attribute depends on the key, the whole key, and nothing but the key, and no transitive dependency remains. Boyce-Codd normal form is stricter: every determinant must be a candidate key."
+    },
+    {
+      "course_id": "dbms-202",
+      "doc_id": "dbms-syllabus",
+      "source": "dbms-syllabus.pdf",
+      "page": 2,
+      "doc_kind": "syllabus",
+      "text": "CS302 DBMS syllabus. CO3: normalise a schema to 3NF and BCNF and explain insertion and deletion anomalies. Faculty rewrite grounding must cite the approved normalization notes, never another course's searching notes."
+    },
+    {
+      "course_id": "os-203",
+      "doc_id": "os-notes-u1",
+      "source": "os-unit1-scheduling.pdf",
+      "page": 3,
+      "doc_kind": "course_material",
+      "text": "UNIT 1 CPU SCHEDULING\nRound-robin scheduling gives each ready process a fixed quantum. A short quantum improves response time and increases context-switch overhead. Priority scheduling can starve low-priority jobs unless aging raises their priority over time."
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "course_id": "dsa-101",
+      "query": "binary search loop invariant on a sorted array",
+      "expected_source": "dsa-unit2-searching.pdf",
+      "expected_page": 4,
+      "must_include": "loop invariant"
+    },
+    {
+      "id": "q2",
+      "course_id": "dsa-101",
+      "query": "first failed build monotonic predicate",
+      "expected_source": "dsa-unit2-searching.pdf",
+      "expected_page": 5,
+      "must_include": "first failed build"
+    },
+    {
+      "id": "q3",
+      "course_id": "dsa-101",
+      "query": "CO2 searching and sorting assessment viva",
+      "expected_source": "dsa-syllabus.pdf",
+      "expected_page": 1,
+      "must_include": "CO2"
+    },
+    {
+      "id": "q4",
+      "course_id": "dbms-202",
+      "query": "Boyce-Codd normal form candidate key",
+      "expected_source": "dbms-unit3-normalization.pdf",
+      "expected_page": 8,
+      "must_include": "Boyce-Codd"
+    },
+    {
+      "id": "q5",
+      "course_id": "os-203",
+      "query": "round robin quantum context switch overhead",
+      "expected_source": "os-unit1-scheduling.pdf",
+      "expected_page": 3,
+      "must_include": "Round-robin"
+    }
+  ]
+}

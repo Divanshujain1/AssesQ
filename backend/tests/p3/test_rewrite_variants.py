@@ -1,1 +1,1 @@
-"""Owner: P3 - Rewrite citation and sandbox-verified variant tests."""
+"""Owner: P3 - Phase 5 equivalent-variant tests live in test_variants.py."""

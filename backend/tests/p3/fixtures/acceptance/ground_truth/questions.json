@@ -1,0 +1,241 @@
+{
+  "dsa-101": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 8,
+        "token": "binary search invariant",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2(a)",
+        "marks": 6,
+        "token": "reverse a singly linked list",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "code"
+      },
+      {
+        "number": "2(b)",
+        "marks": 2,
+        "token": "time complexity",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "3",
+        "marks": 8,
+        "token": "hash table",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "3",
+        "marks": 8,
+        "token": "BST insertion",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "4",
+        "marks": 8,
+        "token": "Trace BFS",
+        "outcomes": [
+          "CO5"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "5",
+        "marks": 8,
+        "token": "merge sort",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "code",
+        "page_span": true
+      },
+      {
+        "number": "6",
+        "marks": 8,
+        "token": "Debug the following binary search",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [
+      {
+        "number": "2",
+        "token": "Answer the following"
+      }
+    ],
+    "or_pairs": [
+      [
+        "hash table",
+        "BST insertion"
+      ]
+    ]
+  },
+  "dbms-202": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 8,
+        "token": "many-to-many relationship",
+        "outcomes": [
+          "CO1"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2",
+        "marks": 8,
+        "token": "joins enrolment",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "code"
+      },
+      {
+        "number": "3(a)",
+        "marks": 4,
+        "token": "Boyce-Codd normal form",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "3(b)",
+        "marks": 4,
+        "token": "BCNF decomposition",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "4",
+        "marks": 8,
+        "token": "ER diagram",
+        "outcomes": [
+          "CO1"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "4",
+        "marks": 8,
+        "token": "relational schema for the same library",
+        "outcomes": [
+          "CO1"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "5",
+        "marks": 8,
+        "token": "violate isolation",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [
+      {
+        "number": "3",
+        "token": "Answer the following"
+      }
+    ],
+    "or_pairs": [
+      [
+        "ER diagram",
+        "relational schema for the same library"
+      ]
+    ]
+  },
+  "os-203": {
+    "assessable": [
+      {
+        "number": "1",
+        "marks": 8,
+        "token": "process control block",
+        "outcomes": [
+          "CO1"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "2",
+        "marks": 8,
+        "token": "waiting time",
+        "outcomes": [
+          "CO2"
+        ],
+        "type": "written"
+      },
+      {
+        "number": "3",
+        "marks": 8,
+        "token": "semaphore solution",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "3",
+        "marks": 8,
+        "token": "monitor solution",
+        "outcomes": [
+          "CO3"
+        ],
+        "type": "design",
+        "or_group": true
+      },
+      {
+        "number": "4",
+        "marks": 8,
+        "token": "waits-for graph",
+        "outcomes": [
+          "CO4"
+        ],
+        "type": "code"
+      },
+      {
+        "number": "5",
+        "marks": 8,
+        "token": "LRU page replacement",
+        "outcomes": [
+          "CO5"
+        ],
+        "type": "written"
+      }
+    ],
+    "parents": [],
+    "or_pairs": [
+      [
+        "semaphore solution",
+        "monitor solution"
+      ]
+    ]
+  }
+}

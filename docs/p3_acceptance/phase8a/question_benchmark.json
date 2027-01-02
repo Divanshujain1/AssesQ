@@ -1,0 +1,1629 @@
+{
+  "papers": {
+    "dsa-101": {
+      "extracted_count": 10,
+      "leaf_count": 9,
+      "detected": 8,
+      "expected": 8,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1": 0.9411764705882353,
+      "marks_accuracy": 0.875,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 0.75,
+      "outcome_accuracy": 0.875,
+      "page_provenance_rate": 1.0,
+      "or_groups_matched": 1,
+      "or_groups_expected": 1,
+      "missing_fields": [
+        {
+          "id": "q7",
+          "marks": 8,
+          "outcomes": [
+            "CO5"
+          ],
+          "type": null
+        },
+        {
+          "id": "q9",
+          "marks": null,
+          "outcomes": [],
+          "type": null
+        }
+      ],
+      "unmatched_truth": [],
+      "extra_leaves": [
+        {
+          "id": "q10",
+          "number": "1",
+          "text": "Explain the defect and the corrected invariant."
+        }
+      ],
+      "matches": [
+        {
+          "token": "binary search invariant",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 8,
+            "token": "binary search invariant",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 8,
+            "type": "written",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Explain the binary search invariant on a sorted array."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "reverse a singly linked list",
+          "matched": true,
+          "expected": {
+            "number": "2(a)",
+            "marks": 6,
+            "token": "reverse a singly linked list",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "code"
+          },
+          "actual": {
+            "id": "q3",
+            "number": "2(a)",
+            "marks": 6,
+            "type": "code",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Write a Python function to reverse a singly linked list."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "time complexity",
+          "matched": true,
+          "expected": {
+            "number": "2(b)",
+            "marks": 2,
+            "token": "time complexity",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q4",
+            "number": "2(b)",
+            "marks": 2,
+            "type": "written",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "State the time complexity of your function."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "hash table",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 8,
+            "token": "hash table",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q5",
+            "number": "3",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": "or-1",
+            "text": "Design a hash table for storing student records."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "BST insertion",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 8,
+            "token": "BST insertion",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q6",
+            "number": "3",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 2,
+            "pages": [
+              2
+            ],
+            "or_group": "or-1",
+            "text": "Design a BST insertion algorithm for the same records."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "Trace BFS",
+          "matched": true,
+          "expected": {
+            "number": "4",
+            "marks": 8,
+            "token": "Trace BFS",
+            "outcomes": [
+              "CO5"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q7",
+            "number": "4",
+            "marks": 8,
+            "type": null,
+            "outcomes": [
+              "CO5"
+            ],
+            "page": 2,
+            "pages": [
+              2
+            ],
+            "or_group": null,
+            "text": "Consider the following case study.\nA campus network stores router ids in a table.\n| Router | Degree |\n| R1 | 3 | | R2 | 2 |\nTrace BFS from R1 and list the visit order."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": true
+        },
+        {
+          "token": "merge sort",
+          "matched": true,
+          "expected": {
+            "number": "5",
+            "marks": 8,
+            "token": "merge sort",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "code",
+            "page_span": true
+          },
+          "actual": {
+            "id": "q8",
+            "number": "5",
+            "marks": 8,
+            "type": "code",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 2,
+            "pages": [
+              2,
+              3
+            ],
+            "or_group": null,
+            "text": "Implement merge sort and preserve stability.\nContinue the merge-sort constraints on the next page.\nThe implementation must keep equal keys in original order."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "Debug the following binary search",
+          "matched": true,
+          "expected": {
+            "number": "6",
+            "marks": 8,
+            "token": "Debug the following binary search",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q9",
+            "number": "6",
+            "marks": null,
+            "type": null,
+            "outcomes": [],
+            "page": 3,
+            "pages": [
+              3
+            ],
+            "or_group": null,
+            "text": "Debug the following binary search. The loop uses high = mid instead of high = mid"
+          },
+          "marks_match": false,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": false
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Explain the binary search invariant on a sorted array.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q1. Explain the binary search invariant on a sorted array. [CO2] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Answer the following",
+          "marks": null,
+          "time_minutes": null,
+          "outcomes": [],
+          "type": null,
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [
+            "q3",
+            "q4"
+          ],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q2. Answer the following:",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Write a Python function to reverse a singly linked list.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "code",
+          "rubric": [],
+          "number": "2(a)",
+          "parent_id": "q2",
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "(a) Write a Python function to reverse a singly linked list. [CO3] [6]",
+          "numbering_style": "letter_paren",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q4",
+          "text": "State the time complexity of your function.",
+          "marks": 2,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "2(b)",
+          "parent_id": "q2",
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "(b) State the time complexity of your function. [CO3] [2]",
+          "numbering_style": "letter_paren",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q5",
+          "text": "Design a hash table for storing student records.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q3. Design a hash table for storing student records. [CO4] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q6",
+          "text": "Design a BST insertion algorithm for the same records.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q3. Design a BST insertion algorithm for the same records. [CO4] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q7",
+          "text": "Consider the following case study.\nA campus network stores router ids in a table.\n| Router | Degree |\n| R1 | 3 | | R2 | 2 |\nTrace BFS from R1 and list the visit order.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO5"
+          ],
+          "type": null,
+          "rubric": [],
+          "number": "4",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q4. Consider the following case study.\nA campus network stores router ids in a table.\n| Router | Degree |\n| R1 | 3 | | R2 | 2 |\nTrace BFS from R1 and list the visit order. [CO5] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q8",
+          "text": "Implement merge sort and preserve stability.\nContinue the merge-sort constraints on the next page.\nThe implementation must keep equal keys in original order.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "code",
+          "rubric": [],
+          "number": "5",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2,
+            3
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q5. Implement merge sort and preserve stability. [CO2] [8]\nContinue the merge-sort constraints on the next page.\nThe implementation must keep equal keys in original order.",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q9",
+          "text": "Debug the following binary search. The loop uses high = mid instead of high = mid",
+          "marks": null,
+          "time_minutes": null,
+          "outcomes": [],
+          "type": null,
+          "rubric": [],
+          "number": "6",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "Q6. Debug the following binary search. The loop uses high = mid instead of high = mid -",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type",
+            "missing_marks"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q10",
+          "text": "Explain the defect and the corrected invariant.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "source": "dsa-end-sem.pdf",
+          "doc_id": "doc_c282eebcaadc",
+          "original_text": "1. Explain the defect and the corrected invariant. [CO2] [8]",
+          "numbering_style": "numeric_dot",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 40,
+      "extracted_total": null,
+      "marks_summary": {
+        "declared_total_marks": 40.0,
+        "computed_total_marks": 48.0,
+        "question_count": 10,
+        "review_count": 7
+      },
+      "warnings": [
+        {
+          "code": "duplicate_number",
+          "message": "Question number 1 appears 2 times.",
+          "number": "1"
+        },
+        {
+          "code": "duplicate_number",
+          "message": "Question number 3 appears 2 times.",
+          "number": "3"
+        },
+        {
+          "code": "missing_marks",
+          "question_id": "q9",
+          "message": "Marks were not found for question 6."
+        },
+        {
+          "code": "total_marks_mismatch",
+          "message": "Declared paper total is 40.0, computed countable total is 48.0."
+        }
+      ],
+      "approved_for_solver": false
+    },
+    "dbms-202": {
+      "extracted_count": 8,
+      "leaf_count": 7,
+      "detected": 7,
+      "expected": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "marks_accuracy": 1.0,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 0.5714285714285714,
+      "outcome_accuracy": 1.0,
+      "page_provenance_rate": null,
+      "or_groups_matched": 1,
+      "or_groups_expected": 1,
+      "missing_fields": [
+        {
+          "id": "q2",
+          "marks": 8,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": null
+        },
+        {
+          "id": "q5",
+          "marks": 4,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": null
+        }
+      ],
+      "unmatched_truth": [],
+      "extra_leaves": [],
+      "matches": [
+        {
+          "token": "many-to-many relationship",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 8,
+            "token": "many-to-many relationship",
+            "outcomes": [
+              "CO1"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO1"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": null,
+            "text": "Explain how a many-to-many relationship is converted to a relational schema."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": true
+        },
+        {
+          "token": "joins enrolment",
+          "matched": true,
+          "expected": {
+            "number": "2",
+            "marks": 8,
+            "token": "joins enrolment",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "code"
+          },
+          "actual": {
+            "id": "q2",
+            "number": "2",
+            "marks": 8,
+            "type": null,
+            "outcomes": [
+              "CO2"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": null,
+            "text": "Write an SQL query that joins enrolment and student and groups by department."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": true
+        },
+        {
+          "token": "Boyce-Codd normal form",
+          "matched": true,
+          "expected": {
+            "number": "3(a)",
+            "marks": 4,
+            "token": "Boyce-Codd normal form",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q4",
+            "number": "3(a)",
+            "marks": 4,
+            "type": "written",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": null,
+            "text": "Define Boyce-Codd normal form."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "BCNF decomposition",
+          "matched": true,
+          "expected": {
+            "number": "3(b)",
+            "marks": 4,
+            "token": "BCNF decomposition",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q5",
+            "number": "3(b)",
+            "marks": 4,
+            "type": null,
+            "outcomes": [
+              "CO3"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": null,
+            "text": "Give one reason a BCNF decomposition is preferred."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": true
+        },
+        {
+          "token": "ER diagram",
+          "matched": true,
+          "expected": {
+            "number": "4",
+            "marks": 8,
+            "token": "ER diagram",
+            "outcomes": [
+              "CO1"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q6",
+            "number": "4",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO1"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": "or-1",
+            "text": "Design an ER diagram for a library with members, books and loans."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "relational schema for the same library",
+          "matched": true,
+          "expected": {
+            "number": "4",
+            "marks": 8,
+            "token": "relational schema for the same library",
+            "outcomes": [
+              "CO1"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q7",
+            "number": "4",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO1"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": "or-1",
+            "text": "Design a relational schema for the same library."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "violate isolation",
+          "matched": true,
+          "expected": {
+            "number": "5",
+            "marks": 8,
+            "token": "violate isolation",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q8",
+            "number": "5",
+            "marks": 8,
+            "type": "written",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": null,
+            "pages": [],
+            "or_group": null,
+            "text": "Consider the following schedule.\n| Step | T1 | T2 |\n| 1 | read A | |\n| 2 | | write A |\nExplain whether the schedule can violate isolation."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Explain how a many-to-many relationship is converted to a relational schema.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO1"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q1. Explain how a many-to-many relationship is converted to a relational schema. [CO1] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Write an SQL query that joins enrolment and student and groups by department.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": null,
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q2. Write an SQL query that joins enrolment and student and groups by department. [CO2] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Answer the following",
+          "marks": null,
+          "time_minutes": null,
+          "outcomes": [],
+          "type": null,
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [
+            "q4",
+            "q5"
+          ],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q3. Answer the following:",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q4",
+          "text": "Define Boyce-Codd normal form.",
+          "marks": 4,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "3(a)",
+          "parent_id": "q3",
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "(a) Define Boyce-Codd normal form. [CO3] [4]",
+          "numbering_style": "letter_paren",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q5",
+          "text": "Give one reason a BCNF decomposition is preferred.",
+          "marks": 4,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": null,
+          "rubric": [],
+          "number": "3(b)",
+          "parent_id": "q3",
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "(b) Give one reason a BCNF decomposition is preferred. [CO3] [4]",
+          "numbering_style": "letter_paren",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q6",
+          "text": "Design an ER diagram for a library with members, books and loans.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO1"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "4",
+          "parent_id": null,
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q4. Design an ER diagram for a library with members, books and loans. [CO1] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q7",
+          "text": "Design a relational schema for the same library.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO1"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "4",
+          "parent_id": null,
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q4. Design a relational schema for the same library. [CO1] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q8",
+          "text": "Consider the following schedule.\n| Step | T1 | T2 |\n| 1 | read A | |\n| 2 | | write A |\nExplain whether the schedule can violate isolation.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "5",
+          "parent_id": null,
+          "children_ids": [],
+          "page": null,
+          "pages": [],
+          "source": "dbms-end-sem.docx",
+          "doc_id": "doc_ef2b24bb7c17",
+          "original_text": "Q5. Consider the following schedule.\n| Step | T1 | T2 |\n| 1 | read A | |\n| 2 | | write A |\nExplain whether the schedule can violate isolation. [CO4] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 40,
+      "extracted_total": null,
+      "marks_summary": {
+        "declared_total_marks": 40.0,
+        "computed_total_marks": 40.0,
+        "question_count": 8,
+        "review_count": 5
+      },
+      "warnings": [
+        {
+          "code": "duplicate_number",
+          "message": "Question number 4 appears 2 times.",
+          "number": "4"
+        }
+      ],
+      "approved_for_solver": false
+    },
+    "os-203": {
+      "extracted_count": 6,
+      "leaf_count": 6,
+      "detected": 6,
+      "expected": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "marks_accuracy": 1.0,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 0.8333333333333334,
+      "outcome_accuracy": 1.0,
+      "page_provenance_rate": 1.0,
+      "or_groups_matched": 1,
+      "or_groups_expected": 1,
+      "missing_fields": [
+        {
+          "id": "q2",
+          "marks": 8,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": null
+        }
+      ],
+      "unmatched_truth": [],
+      "extra_leaves": [],
+      "matches": [
+        {
+          "token": "process control block",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 8,
+            "token": "process control block",
+            "outcomes": [
+              "CO1"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 8,
+            "type": "written",
+            "outcomes": [
+              "CO1"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Explain the role of a process control block."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "waiting time",
+          "matched": true,
+          "expected": {
+            "number": "2",
+            "marks": 8,
+            "token": "waiting time",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q2",
+            "number": "2",
+            "marks": 8,
+            "type": null,
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Compute waiting time for three processes under round robin."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": false,
+          "outcome_match": true
+        },
+        {
+          "token": "semaphore solution",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 8,
+            "token": "semaphore solution",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q3",
+            "number": "3",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": "or-1",
+            "text": "Design a semaphore solution for producer-consumer."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "monitor solution",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 8,
+            "token": "monitor solution",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "design",
+            "or_group": true
+          },
+          "actual": {
+            "id": "q4",
+            "number": "3",
+            "marks": 8,
+            "type": "design",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": 2,
+            "pages": [
+              2
+            ],
+            "or_group": "or-1",
+            "text": "Design a monitor solution for producer-consumer."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "waits-for graph",
+          "matched": true,
+          "expected": {
+            "number": "4",
+            "marks": 8,
+            "token": "waits-for graph",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "code"
+          },
+          "actual": {
+            "id": "q5",
+            "number": "4",
+            "marks": 8,
+            "type": "code",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 2,
+            "pages": [
+              2
+            ],
+            "or_group": null,
+            "text": "Write a Python function that detects a cycle in a waits-for graph."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "LRU page replacement",
+          "matched": true,
+          "expected": {
+            "number": "5",
+            "marks": 8,
+            "token": "LRU page replacement",
+            "outcomes": [
+              "CO5"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q6",
+            "number": "5",
+            "marks": 8,
+            "type": "written",
+            "outcomes": [
+              "CO5"
+            ],
+            "page": 2,
+            "pages": [
+              2
+            ],
+            "or_group": null,
+            "text": "Explain LRU page replacement with a short example."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Explain the role of a process control block.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO1"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q1. Explain the role of a process control block. [CO1] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Compute waiting time for three processes under round robin.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": null,
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q2. Compute waiting time for three processes under round robin. [CO2] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "unknown_type"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Design a semaphore solution for producer-consumer.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q3. Design a semaphore solution for producer-consumer. [CO3] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q4",
+          "text": "Design a monitor solution for producer-consumer.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "design",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q3. Design a monitor solution for producer-consumer. [CO3] [8]",
+          "numbering_style": "q_prefix",
+          "optional": true,
+          "or_group": "or-1",
+          "section": null,
+          "shared_context": null,
+          "needs_review": true,
+          "review_flags": [
+            "duplicate_number"
+          ],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q5",
+          "text": "Write a Python function that detects a cycle in a waits-for graph.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "code",
+          "rubric": [],
+          "number": "4",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q4. Write a Python function that detects a cycle in a waits-for graph. [CO4] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q6",
+          "text": "Explain LRU page replacement with a short example.",
+          "marks": 8,
+          "time_minutes": null,
+          "outcomes": [
+            "CO5"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "5",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 2,
+          "pages": [
+            2
+          ],
+          "source": "os-end-sem-scan.pdf",
+          "doc_id": "doc_8240962e4601",
+          "original_text": "Q5. Explain LRU page replacement with a short example. [CO5] [8]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 40,
+      "extracted_total": null,
+      "marks_summary": {
+        "declared_total_marks": 40.0,
+        "computed_total_marks": 40.0,
+        "question_count": 6,
+        "review_count": 3
+      },
+      "warnings": [
+        {
+          "code": "duplicate_number",
+          "message": "Question number 3 appears 2 times.",
+          "number": "3"
+        }
+      ],
+      "approved_for_solver": false
+    }
+  },
+  "solver_gate_before_approval": {
+    "dsa-101": {
+      "blocked_before_approval": true,
+      "error": {
+        "code": "questions_unapproved",
+        "message": "Unapproved question records cannot enter the solver flow."
+      }
+    },
+    "dbms-202": {
+      "blocked_before_approval": true,
+      "error": {
+        "code": "questions_unapproved",
+        "message": "Unapproved question records cannot enter the solver flow."
+      }
+    },
+    "os-203": {
+      "blocked_before_approval": true,
+      "error": {
+        "code": "questions_unapproved",
+        "message": "Unapproved question records cannot enter the solver flow."
+      }
+    }
+  }
+}

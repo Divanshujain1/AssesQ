@@ -1,0 +1,668 @@
+{
+  "original_assessable": 21,
+  "expanded_assessable": 9,
+  "combined_assessable": 30,
+  "papers": {
+    "dsa-101": {
+      "extracted_count": 3,
+      "leaf_count": 3,
+      "detected": 3,
+      "expected": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "marks_accuracy": 1.0,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 1.0,
+      "outcome_accuracy": 1.0,
+      "page_provenance_rate": 1.0,
+      "or_groups_matched": 0,
+      "or_groups_expected": 0,
+      "missing_fields": [],
+      "unmatched_truth": [],
+      "extra_leaves": [],
+      "matches": [
+        {
+          "token": "sorted array",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 6,
+            "token": "sorted array",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Explain why binary search requires a sorted array."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "binary search tree",
+          "matched": true,
+          "expected": {
+            "number": "2",
+            "marks": 6,
+            "token": "binary search tree",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q2",
+            "number": "2",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Trace insertion into a binary search tree."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "infinite-loop defect",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 6,
+            "token": "infinite-loop defect",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q3",
+            "number": "3",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Debug this loop: high = mid instead of high = mid - 1. Explain the infinite-loop defect."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Explain why binary search requires a sorted array.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-quiz-expanded.pdf",
+          "doc_id": "doc_27cd7baeabdb",
+          "original_text": "Q1. Explain why binary search requires a sorted array. [CO2] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Trace insertion into a binary search tree.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-quiz-expanded.pdf",
+          "doc_id": "doc_27cd7baeabdb",
+          "original_text": "Q2. Trace insertion into a binary search tree. [CO4] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Debug this loop: high = mid instead of high = mid - 1. Explain the infinite-loop defect.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dsa-quiz-expanded.pdf",
+          "doc_id": "doc_27cd7baeabdb",
+          "original_text": "Q3. Debug this loop: high = mid instead of high = mid - 1. Explain the infinite-loop defect.\n[CO2] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 18,
+      "extracted_total": 18.0,
+      "marks_summary": {
+        "declared_total_marks": 18.0,
+        "computed_total_marks": 18.0,
+        "question_count": 3,
+        "review_count": 0
+      }
+    },
+    "dbms-202": {
+      "extracted_count": 3,
+      "leaf_count": 3,
+      "detected": 3,
+      "expected": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "marks_accuracy": 1.0,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 1.0,
+      "outcome_accuracy": 1.0,
+      "page_provenance_rate": 1.0,
+      "or_groups_matched": 0,
+      "or_groups_expected": 0,
+      "missing_fields": [],
+      "unmatched_truth": [],
+      "extra_leaves": [],
+      "matches": [
+        {
+          "token": "candidate key",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 6,
+            "token": "candidate key",
+            "outcomes": [
+              "CO3"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO3"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Define a candidate key."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "HAVING",
+          "matched": true,
+          "expected": {
+            "number": "2",
+            "marks": 6,
+            "token": "HAVING",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "code"
+          },
+          "actual": {
+            "id": "q2",
+            "number": "2",
+            "marks": 6,
+            "type": "code",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Write an SQL query that filters groups with HAVING."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "two-phase locking",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 6,
+            "token": "two-phase locking",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q3",
+            "number": "3",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Explain two-phase locking for isolation."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Define a candidate key.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO3"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dbms-quiz-expanded.pdf",
+          "doc_id": "doc_d4d9becc8831",
+          "original_text": "Q1. Define a candidate key. [CO3] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Write an SQL query that filters groups with HAVING.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "code",
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dbms-quiz-expanded.pdf",
+          "doc_id": "doc_d4d9becc8831",
+          "original_text": "Q2. Write an SQL query that filters groups with HAVING. [CO2] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Explain two-phase locking for isolation.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "dbms-quiz-expanded.pdf",
+          "doc_id": "doc_d4d9becc8831",
+          "original_text": "Q3. Explain two-phase locking for isolation. [CO4] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 18,
+      "extracted_total": 18.0,
+      "marks_summary": {
+        "declared_total_marks": 18.0,
+        "computed_total_marks": 18.0,
+        "question_count": 3,
+        "review_count": 0
+      }
+    },
+    "os-203": {
+      "extracted_count": 3,
+      "leaf_count": 3,
+      "detected": 3,
+      "expected": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "marks_accuracy": 1.0,
+      "numbering_accuracy": 1.0,
+      "type_accuracy": 1.0,
+      "outcome_accuracy": 1.0,
+      "page_provenance_rate": 1.0,
+      "or_groups_matched": 0,
+      "or_groups_expected": 0,
+      "missing_fields": [],
+      "unmatched_truth": [],
+      "extra_leaves": [],
+      "matches": [
+        {
+          "token": "context switch",
+          "matched": true,
+          "expected": {
+            "number": "1",
+            "marks": 6,
+            "token": "context switch",
+            "outcomes": [
+              "CO1"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q1",
+            "number": "1",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO1"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Explain a context switch."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "shortest job first",
+          "matched": true,
+          "expected": {
+            "number": "2",
+            "marks": 6,
+            "token": "shortest job first",
+            "outcomes": [
+              "CO2"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q2",
+            "number": "2",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO2"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Compute waiting time under shortest job first."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        },
+        {
+          "token": "circular wait",
+          "matched": true,
+          "expected": {
+            "number": "3",
+            "marks": 6,
+            "token": "circular wait",
+            "outcomes": [
+              "CO4"
+            ],
+            "type": "written"
+          },
+          "actual": {
+            "id": "q3",
+            "number": "3",
+            "marks": 6,
+            "type": "written",
+            "outcomes": [
+              "CO4"
+            ],
+            "page": 1,
+            "pages": [
+              1
+            ],
+            "or_group": null,
+            "text": "Give one reason circular wait causes deadlock."
+          },
+          "marks_match": true,
+          "number_match": true,
+          "type_match": true,
+          "outcome_match": true
+        }
+      ],
+      "extracted": [
+        {
+          "id": "q1",
+          "text": "Explain a context switch.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO1"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "1",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-quiz-expanded.pdf",
+          "doc_id": "doc_2762d97c353b",
+          "original_text": "Q1. Explain a context switch. [CO1] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q2",
+          "text": "Compute waiting time under shortest job first.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO2"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "2",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-quiz-expanded.pdf",
+          "doc_id": "doc_2762d97c353b",
+          "original_text": "Q2. Compute waiting time under shortest job first. [CO2] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        },
+        {
+          "id": "q3",
+          "text": "Give one reason circular wait causes deadlock.",
+          "marks": 6,
+          "time_minutes": null,
+          "outcomes": [
+            "CO4"
+          ],
+          "type": "written",
+          "rubric": [],
+          "number": "3",
+          "parent_id": null,
+          "children_ids": [],
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "source": "os-quiz-expanded.pdf",
+          "doc_id": "doc_2762d97c353b",
+          "original_text": "Q3. Give one reason circular wait causes deadlock. [CO4] [6]",
+          "numbering_style": "q_prefix",
+          "optional": false,
+          "or_group": null,
+          "section": null,
+          "shared_context": null,
+          "needs_review": false,
+          "review_flags": [],
+          "review_status": "extracted",
+          "extraction_method": "deterministic",
+          "corrected": null
+        }
+      ],
+      "declared_total": 18,
+      "extracted_total": 18.0,
+      "marks_summary": {
+        "declared_total_marks": 18.0,
+        "computed_total_marks": 18.0,
+        "question_count": 3,
+        "review_count": 0
+      }
+    }
+  },
+  "note": "Expanded papers are additive. The original three-paper benchmark is unchanged."
+}

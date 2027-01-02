@@ -1,0 +1,131 @@
+{
+  "mode": "MOCK",
+  "sample_count": 12,
+  "mae_pct": 12.89,
+  "max_abs_error_pct": 20.0,
+  "pearson_r": 0.8855,
+  "unverified_quotes": 0,
+  "flagged_disagreements": 0,
+  "telemetry": {
+    "total_calls": 24,
+    "ok_calls": 24,
+    "failed_calls": 0,
+    "cache_hits": 0,
+    "cache_hit_rate": 0.0,
+    "total_input_tokens": 13501,
+    "total_output_tokens": 3575,
+    "total_cost_usd": 0.0,
+    "median_latency_ms": 74.25,
+    "p95_latency_ms": 189.65
+  },
+  "details": [
+    {
+      "submission_id": "t-01",
+      "question_id": "dsa-01",
+      "teacher_pct": 90.0,
+      "ai_artifact_pct": 82.7,
+      "abs_error_pct": 7.3,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-02",
+      "question_id": "dsa-01",
+      "teacher_pct": 60.0,
+      "ai_artifact_pct": 47.0,
+      "abs_error_pct": 13.0,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-03",
+      "question_id": "dsa-01",
+      "teacher_pct": 20.0,
+      "ai_artifact_pct": 37.3,
+      "abs_error_pct": 17.3,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-04",
+      "question_id": "dsa-12",
+      "teacher_pct": 85.0,
+      "ai_artifact_pct": 89.8,
+      "abs_error_pct": 4.8,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-05",
+      "question_id": "dsa-12",
+      "teacher_pct": 45.0,
+      "ai_artifact_pct": 38.0,
+      "abs_error_pct": 7.0,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-06",
+      "question_id": "dsa-18",
+      "teacher_pct": 80.0,
+      "ai_artifact_pct": 92.8,
+      "abs_error_pct": 12.8,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-07",
+      "question_id": "dsa-23",
+      "teacher_pct": 75.0,
+      "ai_artifact_pct": 95.0,
+      "abs_error_pct": 20.0,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-08",
+      "question_id": "dsa-23",
+      "teacher_pct": 30.0,
+      "ai_artifact_pct": 49.1,
+      "abs_error_pct": 19.1,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-09",
+      "question_id": "dsa-28",
+      "teacher_pct": 85.0,
+      "ai_artifact_pct": 100.0,
+      "abs_error_pct": 15.0,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-10",
+      "question_id": "dsa-35",
+      "teacher_pct": 80.0,
+      "ai_artifact_pct": 96.6,
+      "abs_error_pct": 16.6,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-11",
+      "question_id": "dsa-35",
+      "teacher_pct": 50.0,
+      "ai_artifact_pct": 38.2,
+      "abs_error_pct": 11.8,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    },
+    {
+      "submission_id": "t-12",
+      "question_id": "dsa-22",
+      "teacher_pct": 90.0,
+      "ai_artifact_pct": 100.0,
+      "abs_error_pct": 10.0,
+      "consistency_flag": false,
+      "all_quotes_verified": true
+    }
+  ]
+}
