@@ -1,2 +1,5 @@
-<!-- Owner: P1 - Jinja2 template for printable assignment export -->
+<!doctype html>
+<html><body><h1>{{ assignment.title }}</h1><p>AI policy: {{ assignment.ai_policy }} | Rubric version: {{ assignment.rubric_version }}</p>
+<ol>{% for question in questions %}<li>{{ question.text }} — {{ question.marks }} marks, {{ question.time_minutes }} minutes</li>{% endfor %}</ol>
+</body></html>
 

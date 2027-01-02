@@ -34,7 +34,7 @@ def extract_json_object(raw_text: str) -> dict[str, Any]:
     if not text:
         raise ValueError("LLM returned empty response.")
 
-    # Fast path: valid pure JSON.
+    # Try 1: Best case — model returned clean, pure JSON.
     try:
         parsed = json.loads(text)
         if isinstance(parsed, dict):
@@ -42,14 +42,15 @@ def extract_json_object(raw_text: str) -> dict[str, Any]:
     except json.JSONDecodeError:
         pass
 
-    # Second path: fenced ```json { ... } ``` block.
+    # Try 2: Common quirk — model wrapped JSON inside ```json ... ``` markdown fences.
     fence = _FENCE_RE.search(text)
     if fence:
         parsed = json.loads(fence.group(1))
         if isinstance(parsed, dict):
             return parsed
 
-    # Fallback: slice from first '{' to last '}'.
+    # Try 3: Last resort — model added chatty text before/after the JSON object.
+    # Slice from the very first '{' to the very last '}' and try parsing that.
     start = text.find("{")
     end = text.rfind("}")
     if start != -1 and end > start:
@@ -92,19 +93,25 @@ def run_structured_with_retries(
     last_raw: RawProviderResponse | None = None
     last_error = "no attempt made"
 
+    # Exponential backoff: wait 0.25s, then 0.5s, then 1.0s... so we don't hammer
+    # a temporarily overloaded API with rapid-fire retries.
     for attempt in range(max(0, max_retries) + 1):
         attempts = attempt + 1
         try:
             raw = invoke_with_timeout(call_fn, timeout_seconds)
             last_raw = raw
+            # Parse text -> dict -> strict Pydantic model (checks every field & type).
             parsed_dict = extract_json_object(raw.text)
             validated = schema.model_validate(parsed_dict)
             return validated, raw, None, attempts
         except TimeoutError as exc:
+            # Slow/hung provider socket — record clearly instead of waiting forever.
             last_error = f"timeout: {exc}"
         except (ValidationError, ValueError, json.JSONDecodeError) as exc:
+            # Model replied, but forgot a required field or returned broken JSON.
             last_error = f"invalid_structured_output: {exc}"
         except Exception as exc:
+            # Network drop, 429 rate limit, 500 server error, or missing API key.
             last_error = f"provider_error: {type(exc).__name__}: {exc}"
 
         if attempt < max_retries and backoff_base_seconds > 0:

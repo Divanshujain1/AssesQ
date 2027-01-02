@@ -49,6 +49,9 @@ def classify_vulnerability(
 def compute_resilience(runs: Iterable[SolverRunRecord]) -> ResilienceMetrics:
     """Compute R, strongest solver, disagreement, and per-model run variation."""
     all_runs = list(runs)
+    # Filter to ONLY runs where BOTH solving AND grading succeeded.
+    # Beginner mistake: treating a timeout/error as 0 marks makes the question look
+    # artificially "hard for AI" when really the API just had a network hiccup!
     valid = [
         r
         for r in all_runs
@@ -72,10 +75,13 @@ def compute_resilience(runs: Iterable[SolverRunRecord]) -> ResilienceMetrics:
             disclaimer=RESILIENCE_DISCLAIMER,
         )
 
+    # Core formula: if AI averages 80%, R = 100 - 80 = 20 (easy for AI -> weak question).
+    # If AI averages 40%, R = 100 - 40 = 60 (harder for AI -> more resilient question).
     pcts = [float(r.normalized_pct) for r in valid if r.normalized_pct is not None]
     mean_pct = round(statistics.fmean(pcts), 2)
     resilience = round(max(0.0, min(100.0, 100.0 - mean_pct)), 2)
 
+    # Strongest solver catches danger hidden by the mean (e.g. [100, 20, 20]).
     best_run = max(valid, key=lambda r: float(r.normalized_pct or 0.0))
     strongest = StrongestSolver(
         model=best_run.model,
@@ -83,6 +89,8 @@ def compute_resilience(runs: Iterable[SolverRunRecord]) -> ResilienceMetrics:
         normalized_pct=round(float(best_run.normalized_pct or 0.0), 2),
     )
 
+    # Disagreement measures how much DIFFERENT AI families differed from each other.
+    # High disagreement tells faculty "models are unsure — inspect this question carefully."
     disagreement_range = round(max(pcts) - min(pcts), 2)
     disagreement_stdev = round(statistics.pstdev(pcts), 2) if len(pcts) > 1 else 0.0
 

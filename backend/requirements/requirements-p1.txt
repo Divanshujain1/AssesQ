@@ -1,2 +1,9 @@
 # Owner: P1 (FastAPI, Pydantic, DB, Auth, Redis, PDF export)
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+pydantic>=2.0,<3
+python-multipart>=0.0.9
+reportlab>=4.0
+sqlalchemy>=2.0,<3
+redis>=5.0,<6
 

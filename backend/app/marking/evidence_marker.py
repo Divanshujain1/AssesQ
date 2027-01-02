@@ -30,7 +30,12 @@ def _normalize_ws(text: str) -> str:
 
 
 def verify_quote_in_submission(quote: str, raw_submission: str) -> bool:
-    """Check whether `quote` appears verbatim (modulo whitespace) in submission."""
+    """Check whether `quote` appears verbatim (modulo whitespace) in submission.
+
+    Why? LLMs sometimes "hallucinate" (invent) a quote that sounds plausible
+    but never existed in the student's work. A plain Python substring check
+    cannot be fooled or talked into agreeing.
+    """
     q = _normalize_ws(quote)
     if not q:
         return False
@@ -112,9 +117,12 @@ def mark_submission_with_evidence(
     total = 0.0
     unverified = 0
 
+    # Clamp awarded marks to [0, max_marks] so an LLM bug can never award 15/10 or -2/10.
     for item in output.criteria:
         awarded = round(min(max(0.0, float(item.awarded_marks)), float(item.max_marks)), 2)
         total += awarded
+        # Giving 0 marks with no quote is valid (nothing matched). Giving > 0 marks
+        # requires a quote that Python confirms is REALLY inside the student's submission.
         is_verified = (
             True
             if awarded == 0.0 and not item.verbatim_quote.strip()

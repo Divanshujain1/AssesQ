@@ -135,6 +135,8 @@ class LLMClient:
         schema_name = schema.__name__
         t0 = time.perf_counter()
 
+        # STEP 1: Pick which AI company (or offline Mock) will answer this call.
+        # `family` is "gemini" | "openai" | "anthropic" | "mock".
         try:
             family, adapter, is_mock = self._select_adapter(effective_model)
         except Exception as exc:
@@ -165,6 +167,9 @@ class LLMClient:
                 error=err,
             )
 
+        # STEP 2: Build a unique SHA-256 fingerprint of ALL inputs that affect the answer.
+        # If the exact same call ran before, we return the saved result at $0.00 cost.
+        # Changing the prompt version or temperature creates a new key -> fresh API call.
         cache_key = build_cache_key(
             model=effective_model,
             prompt_version=prompt_version,
@@ -211,6 +216,8 @@ class LLMClient:
                 # Stale/incompatible cache entry: fall through and refresh.
                 pass
 
+        # STEP 3: Budget circuit breaker (live calls only).
+        # Stops accidental runaway API bills BEFORE sending a paid request.
         if not is_mock:
             try:
                 self.telemetry.check_budget(self.config.max_budget_usd)
@@ -263,6 +270,8 @@ class LLMClient:
                 timeout_seconds=self.config.timeout_seconds,
             )
 
+        # STEP 4: Call the model with a hard wall-clock timeout + bounded retries.
+        # Every retry re-checks JSON parsing and Pydantic schema validation.
         validated, raw, err, attempts = run_structured_with_retries(
             call_fn=_invoke,
             schema=schema,
@@ -275,6 +284,8 @@ class LLMClient:
         out_tok = raw.output_tokens if raw else 0
         cost = 0.0 if is_mock else self.config.estimate_cost_usd(effective_model, in_tok, out_tok)
 
+        # STEP 5: If all retries failed, NEVER invent a 0 score or fake answer.
+        # Log the exact error to telemetry and return status="failed" loudly.
         if validated is None:
             self.telemetry.record(
                 CallMetric(
@@ -307,6 +318,7 @@ class LLMClient:
                 error=err,
             )
 
+        # STEP 6: Only VALID responses get saved to cache (so outages retry cleanly later).
         self.cache.set(
             cache_key,
             {
